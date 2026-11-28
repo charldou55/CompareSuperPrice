@@ -1,80 +1,205 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T17:38:05.092401+00:00",
+  "generatedAt": "2026-11-28T18:48:55.907658+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 2,
-  "productsStored": 38883,
-  "shards": 1048,
-  "barcodeShards": 2624,
+  "chainsWithSuccessfulDownloads": 4,
+  "storesDownloadedThisRun": 12,
+  "productsStored": 38902,
+  "shards": 1049,
+  "barcodeShards": 2625,
   "uniqueStoresCovered": 54,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "hatzi-hinam",
-      "name": "חצי חינם",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://shop.hazi-hinam.co.il/Prices -> HTTP 403"
+      "chain": "rami-levy",
+      "name": "רמי לוי",
+      "status": "success",
+      "availableCityBranches": 11,
+      "stores": [
+        {
+          "store": "013",
+          "subchain": "001",
+          "name": "גבעת שאול",
+          "city": "ירושלים",
+          "published": "2026-11-28T18:00:10+02:00",
+          "items": 12207,
+          "status": "success"
+        },
+        {
+          "store": "022",
+          "subchain": "001",
+          "name": "כנפי נשרים",
+          "city": "ירושלים",
+          "published": "2026-11-28T18:00:06+02:00",
+          "items": 13319,
+          "status": "success"
+        },
+        {
+          "store": "703",
+          "subchain": "001",
+          "name": "בית הפירות פת",
+          "city": "ירושלים",
+          "published": "2026-11-28T12:00:07+02:00",
+          "items": 5227,
+          "status": "success"
+        },
+        {
+          "store": "001",
+          "subchain": "001",
+          "name": "תלפיות",
+          "city": "ירושלים",
+          "published": "2026-11-28T12:15:00+02:00",
+          "items": 12930,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 99,
+      "inventoryCitiesSample": [
+        "0",
+        "1015",
+        "1031",
+        "1034",
+        "1139",
+        "1165",
+        "1200",
+        "171",
+        "195",
+        "2400",
+        "246",
+        "2500"
+      ]
     },
     {
-      "chain": "politzer",
-      "name": "פוליצר",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 8,
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "success",
+      "availableCityBranches": 1,
+      "stores": [
+        {
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
+          "city": "ירושלים",
+          "published": "2026-11-28T00:40:32+02:00",
+          "items": 11876,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 1,
+      "inventoryCount": 51,
       "inventoryCitiesSample": [
         "0"
       ]
     },
     {
-      "chain": "super-pharm",
-      "name": "סופר פארם",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "super-pharm: no Stores file"
-    },
-    {
-      "chain": "zol-vebegadol",
-      "name": "זול ובגדול",
+      "chain": "osher-ad",
+      "name": "אושר עד",
       "status": "success",
-      "availableCityBranches": 24,
+      "availableCityBranches": 3,
       "stores": [
         {
-          "store": "016",
-          "subchain": "000",
-          "name": "מחנה יהודה",
+          "store": "003",
+          "subchain": "001",
+          "name": "גבעת שאול",
           "city": "ירושלים",
-          "published": "2026-11-28T04:03:51+02:00",
-          "items": 5038,
+          "published": "2026-11-28T14:05:01+02:00",
+          "items": 6518,
           "status": "success"
         },
         {
-          "store": "023",
-          "subchain": "000",
-          "name": "רמות לואי ליפסקי",
+          "store": "026",
+          "subchain": "001",
+          "name": "תלפיות",
           "city": "ירושלים",
-          "published": "2026-11-28T04:03:51+02:00",
-          "items": 3004,
+          "published": "2026-11-28T14:05:01+02:00",
+          "items": 6542,
+          "status": "success"
+        },
+        {
+          "store": "028",
+          "subchain": "001",
+          "name": "שמגר",
+          "city": "ירושלים",
+          "published": "2026-11-28T14:05:01+02:00",
+          "items": 6043,
           "status": "success"
         }
       ],
-      "selectedBranches": 2,
-      "inventoryCount": 35,
+      "selectedBranches": 3,
+      "inventoryCount": 24,
+      "inventoryCitiesSample": [
+        "155",
+        "2006",
+        "2610",
+        "2620",
+        "3000",
+        "3780",
+        "4000",
+        "5000",
+        "6100",
+        "6500",
+        "6900",
+        "70"
+      ]
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "013",
+          "subchain": "000",
+          "name": "מרכז כלל",
+          "city": "ירושלים",
+          "published": "2026-11-28T03:02:35+02:00",
+          "items": 4894,
+          "status": "success"
+        },
+        {
+          "store": "017",
+          "subchain": "000",
+          "name": "הר חוצבים",
+          "city": "ירושלים",
+          "published": "2026-11-28T03:02:35+02:00",
+          "items": 2214,
+          "status": "success"
+        },
+        {
+          "store": "018",
+          "subchain": "000",
+          "name": "גילה",
+          "city": "ירושלים",
+          "published": "2026-11-28T03:02:35+02:00",
+          "items": 2061,
+          "status": "success"
+        },
+        {
+          "store": "001",
+          "subchain": "000",
+          "name": "רכס",
+          "city": "ירושלים",
+          "published": "2026-11-28T03:02:35+02:00",
+          "items": 1696,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
       "inventoryCitiesSample": [
         "0",
-        "1015",
-        "2610",
         "3000",
         "3616",
-        "70",
-        "7100"
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
       ]
     }
   ]
