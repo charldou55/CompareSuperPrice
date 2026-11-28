@@ -1,205 +1,80 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T10:10:01.817736+00:00",
+  "generatedAt": "2026-11-28T17:38:05.092401+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 4,
-  "storesDownloadedThisRun": 12,
-  "productsStored": 38735,
-  "shards": 1049,
-  "barcodeShards": 2622,
+  "chainsWithSuccessfulDownloads": 1,
+  "storesDownloadedThisRun": 2,
+  "productsStored": 38883,
+  "shards": 1048,
+  "barcodeShards": 2624,
   "uniqueStoresCovered": 54,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "success",
-      "availableCityBranches": 11,
-      "stores": [
-        {
-          "store": "003",
-          "subchain": "001",
-          "name": "רמות",
-          "city": "ירושלים",
-          "published": "2026-11-28T12:00:06+02:00",
-          "items": 7626,
-          "status": "success"
-        },
-        {
-          "store": "005",
-          "subchain": "001",
-          "name": "רב מכר",
-          "city": "ירושלים",
-          "published": "2026-11-28T00:10:00+02:00",
-          "items": 14828,
-          "status": "success"
-        },
-        {
-          "store": "706",
-          "subchain": "001",
-          "name": "ב.הפירות ארמון הנציב",
-          "city": "ירושלים",
-          "published": "2026-11-28T12:00:06+02:00",
-          "items": 5455,
-          "status": "success"
-        },
-        {
-          "store": "002",
-          "subchain": "001",
-          "name": "בזק מחסני מזון",
-          "city": "ירושלים",
-          "published": "2026-11-28T00:10:15+02:00",
-          "items": 11541,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 99,
-      "inventoryCitiesSample": [
-        "0",
-        "1015",
-        "1031",
-        "1034",
-        "1139",
-        "1165",
-        "1200",
-        "171",
-        "195",
-        "2400",
-        "246",
-        "2500"
-      ]
+      "chain": "hatzi-hinam",
+      "name": "חצי חינם",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://shop.hazi-hinam.co.il/Prices -> HTTP 403"
     },
     {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "success",
-      "availableCityBranches": 1,
-      "stores": [
-        {
-          "store": "020",
-          "subchain": "001",
-          "name": "ירושלים תלפיות",
-          "city": "ירושלים",
-          "published": "2026-11-28T00:40:32+02:00",
-          "items": 11876,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 1,
-      "inventoryCount": 51,
+      "chain": "politzer",
+      "name": "פוליצר",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 8,
       "inventoryCitiesSample": [
         "0"
       ]
     },
     {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "success",
-      "availableCityBranches": 3,
-      "stores": [
-        {
-          "store": "003",
-          "subchain": "001",
-          "name": "גבעת שאול",
-          "city": "ירושלים",
-          "published": "2026-11-28T11:05:02+02:00",
-          "items": 6518,
-          "status": "success"
-        },
-        {
-          "store": "026",
-          "subchain": "001",
-          "name": "תלפיות",
-          "city": "ירושלים",
-          "published": "2026-11-28T11:05:01+02:00",
-          "items": 6542,
-          "status": "success"
-        },
-        {
-          "store": "028",
-          "subchain": "001",
-          "name": "שמגר",
-          "city": "ירושלים",
-          "published": "2026-11-28T11:05:01+02:00",
-          "items": 6043,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 3,
-      "inventoryCount": 24,
-      "inventoryCitiesSample": [
-        "155",
-        "2006",
-        "2610",
-        "2620",
-        "3000",
-        "3780",
-        "4000",
-        "5000",
-        "6100",
-        "6500",
-        "6900",
-        "70"
-      ]
+      "chain": "super-pharm",
+      "name": "סופר פארם",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "super-pharm: no Stores file"
     },
     {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
+      "chain": "zol-vebegadol",
+      "name": "זול ובגדול",
       "status": "success",
-      "availableCityBranches": 19,
+      "availableCityBranches": 24,
       "stores": [
         {
-          "store": "009",
+          "store": "016",
           "subchain": "000",
-          "name": "גבעת מרדכי",
+          "name": "מחנה יהודה",
           "city": "ירושלים",
-          "published": "2026-11-28T03:02:35+02:00",
-          "items": 3055,
+          "published": "2026-11-28T04:03:51+02:00",
+          "items": 5038,
           "status": "success"
         },
         {
-          "store": "011",
+          "store": "023",
           "subchain": "000",
-          "name": "הר חומה",
+          "name": "רמות לואי ליפסקי",
           "city": "ירושלים",
-          "published": "2026-11-28T03:02:35+02:00",
-          "items": 2522,
-          "status": "success"
-        },
-        {
-          "store": "063",
-          "subchain": "000",
-          "name": "מורדות גילה",
-          "city": "ירושלים",
-          "published": "2026-11-28T03:02:35+02:00",
-          "items": 1373,
-          "status": "success"
-        },
-        {
-          "store": "004",
-          "subchain": "000",
-          "name": "פסגת זאב",
-          "city": "ירושלים",
-          "published": "2026-11-28T03:02:35+02:00",
-          "items": 1511,
+          "published": "2026-11-28T04:03:51+02:00",
+          "items": 3004,
           "status": "success"
         }
       ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
+      "selectedBranches": 2,
+      "inventoryCount": 35,
       "inventoryCitiesSample": [
         "0",
+        "1015",
+        "2610",
         "3000",
         "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
+        "70",
+        "7100"
       ]
     }
   ]
