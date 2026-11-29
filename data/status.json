@@ -1,117 +1,205 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T07:38:51.234168+00:00",
+  "generatedAt": "2026-11-29T08:36:04.270516+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 2,
-  "storesDownloadedThisRun": 3,
-  "productsStored": 38811,
+  "chainsWithSuccessfulDownloads": 4,
+  "storesDownloadedThisRun": 12,
+  "productsStored": 38776,
   "shards": 1049,
-  "barcodeShards": 2620,
+  "barcodeShards": 2619,
   "uniqueStoresCovered": 53,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "dor-alon",
-      "name": "דור אלון",
+      "chain": "rami-levy",
+      "name": "רמי לוי",
+      "status": "success",
+      "availableCityBranches": 11,
+      "stores": [
+        {
+          "store": "003",
+          "subchain": "001",
+          "name": "רמות",
+          "city": "ירושלים",
+          "published": "2026-11-29T00:10:13+02:00",
+          "items": 7611,
+          "status": "success"
+        },
+        {
+          "store": "005",
+          "subchain": "001",
+          "name": "רב מכר",
+          "city": "ירושלים",
+          "published": "2026-11-29T07:08:20+02:00",
+          "items": 14794,
+          "status": "success"
+        },
+        {
+          "store": "706",
+          "subchain": "001",
+          "name": "ב.הפירות ארמון הנציב",
+          "city": "ירושלים",
+          "published": "2026-11-29T00:10:09+02:00",
+          "items": 5444,
+          "status": "success"
+        },
+        {
+          "store": "001",
+          "subchain": "001",
+          "name": "תלפיות",
+          "city": "ירושלים",
+          "published": "2026-11-29T00:10:17+02:00",
+          "items": 12873,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 99,
+      "inventoryCitiesSample": [
+        "0",
+        "1015",
+        "1031",
+        "1034",
+        "1139",
+        "1165",
+        "1200",
+        "171",
+        "195",
+        "2400",
+        "246",
+        "2500"
+      ]
+    },
+    {
+      "chain": "yochananof",
+      "name": "יוחננוף",
       "status": "success",
       "availableCityBranches": 1,
       "stores": [
         {
-          "store": "801",
-          "subchain": "002",
-          "name": "הרכבים ירושלים",
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
           "city": "ירושלים",
-          "published": "2026-11-29T00:35:18+02:00",
-          "items": 1045,
+          "published": "2026-11-29T00:40:32+02:00",
+          "items": 11854,
           "status": "success"
         }
       ],
       "selectedBranches": 1,
-      "inventoryCount": 157,
+      "inventoryCount": 51,
       "inventoryCitiesSample": [
-        "0",
-        "104",
-        "1247",
-        "1262",
-        "127",
-        "139",
-        "154",
-        "158",
-        "166",
-        "194",
-        "2015",
-        "2023"
+        "0"
       ]
     },
     {
-      "chain": "mahsanei-hashuk",
-      "name": "מחסני השוק",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: timed out"
-    },
-    {
-      "chain": "stop-market",
-      "name": "סטופ מרקט",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 11,
-      "inventoryCitiesSample": [
-        "240",
-        "250",
-        "4000",
-        "6400",
-        "7400",
-        "8300",
-        "96",
-        "9700"
-      ]
-    },
-    {
-      "chain": "wolt",
-      "name": "וולט",
+      "chain": "osher-ad",
+      "name": "אושר עד",
       "status": "success",
-      "availableCityBranches": 2,
+      "availableCityBranches": 3,
       "stores": [
         {
-          "store": "014",
-          "subchain": "000",
-          "name": "וולט מרקט | סינמה סיטי ירושלים",
+          "store": "003",
+          "subchain": "001",
+          "name": "גבעת שאול",
           "city": "ירושלים",
-          "published": "2026-11-29T00:00:59+02:00",
-          "items": 5051,
+          "published": "2026-11-29T08:00:18+02:00",
+          "items": 6504,
           "status": "success"
         },
         {
-          "store": "024",
-          "subchain": "000",
-          "name": "וולט מרקט | ירושלים תלפיות",
+          "store": "026",
+          "subchain": "001",
+          "name": "תלפיות",
           "city": "ירושלים",
-          "published": "2026-11-29T00:00:36+02:00",
-          "items": 5863,
+          "published": "2026-11-29T08:00:02+02:00",
+          "items": 6536,
+          "status": "success"
+        },
+        {
+          "store": "028",
+          "subchain": "001",
+          "name": "שמגר",
+          "city": "ירושלים",
+          "published": "2026-11-29T07:00:05+02:00",
+          "items": 6038,
           "status": "success"
         }
       ],
-      "selectedBranches": 2,
-      "inventoryCount": 37,
+      "selectedBranches": 3,
+      "inventoryCount": 24,
       "inventoryCitiesSample": [
-        "אור יהודה",
-        "אילון",
-        "אשדוד",
-        "באר שבע",
-        "הרצליה",
-        "חדרה",
-        "חיפה",
-        "ירושלים",
-        "כפר סבא",
-        "כפר קאסם",
-        "מודיעין-מכבים-רעות",
-        "נס ציונה"
+        "155",
+        "2006",
+        "2610",
+        "2620",
+        "3000",
+        "3780",
+        "4000",
+        "5000",
+        "6100",
+        "6500",
+        "6900",
+        "70"
+      ]
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "023",
+          "subchain": "000",
+          "name": "קק\"ל",
+          "city": "ירושלים",
+          "published": "2026-11-29T03:02:32+02:00",
+          "items": 2015,
+          "status": "success"
+        },
+        {
+          "store": "043",
+          "subchain": "000",
+          "name": "השישה עשר",
+          "city": "ירושלים",
+          "published": "2026-11-29T03:02:32+02:00",
+          "items": 1687,
+          "status": "success"
+        },
+        {
+          "store": "044",
+          "subchain": "000",
+          "name": "שמעון חכם",
+          "city": "ירושלים",
+          "published": "2026-11-29T03:02:32+02:00",
+          "items": 1863,
+          "status": "success"
+        },
+        {
+          "store": "003",
+          "subchain": "000",
+          "name": "סנהדריה",
+          "city": "ירושלים",
+          "published": "2026-11-29T03:02:32+02:00",
+          "items": 4324,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
+      "inventoryCitiesSample": [
+        "0",
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
       ]
     }
   ]
