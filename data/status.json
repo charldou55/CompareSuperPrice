@@ -1,148 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T11:16:52.464245+00:00",
+  "generatedAt": "2026-12-04T04:29:39.333293+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 4,
-  "storesDownloadedThisRun": 12,
-  "productsStored": 37522,
-  "shards": 1022,
-  "barcodeShards": 2568,
-  "uniqueStoresCovered": 50,
+  "chainsWithSuccessfulDownloads": 1,
+  "storesDownloadedThisRun": 2,
+  "productsStored": 37235,
+  "shards": 1019,
+  "barcodeShards": 2552,
+  "uniqueStoresCovered": 48,
   "uniqueChainsCovered": 9,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "success",
-      "availableCityBranches": 11,
-      "stores": [
-        {
-          "store": "013",
-          "subchain": "001",
-          "name": "גבעת שאול",
-          "city": "ירושלים",
-          "published": "2026-12-03T12:00:10+02:00",
-          "items": 12215,
-          "status": "success"
-        },
-        {
-          "store": "022",
-          "subchain": "001",
-          "name": "כנפי נשרים",
-          "city": "ירושלים",
-          "published": "2026-12-03T06:00:06+02:00",
-          "items": 13314,
-          "status": "success"
-        },
-        {
-          "store": "703",
-          "subchain": "001",
-          "name": "בית הפירות פת",
-          "city": "ירושלים",
-          "published": "2026-12-03T12:00:07+02:00",
-          "items": 5214,
-          "status": "success"
-        },
-        {
-          "store": "002",
-          "subchain": "001",
-          "name": "בזק מחסני מזון",
-          "city": "ירושלים",
-          "published": "2026-12-03T12:15:00+02:00",
-          "items": 11498,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 99,
+      "chain": "city-market",
+      "name": "סיטי מרקט",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 73,
       "inventoryCitiesSample": [
         "0",
-        "1015",
-        "1031",
-        "1034",
-        "1139",
-        "1165",
         "1200",
-        "171",
-        "195",
-        "2400",
-        "246",
-        "2500"
-      ]
-    },
-    {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "success",
-      "availableCityBranches": 1,
-      "stores": [
-        {
-          "store": "020",
-          "subchain": "001",
-          "name": "ירושלים תלפיות",
-          "city": "ירושלים",
-          "published": "2026-12-03T00:41:01+02:00",
-          "items": 11871,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 1,
-      "inventoryCount": 51,
-      "inventoryCitiesSample": [
-        "0"
-      ]
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "success",
-      "availableCityBranches": 3,
-      "stores": [
-        {
-          "store": "003",
-          "subchain": "001",
-          "name": "גבעת שאול",
-          "city": "ירושלים",
-          "published": "2026-12-03T11:05:02+02:00",
-          "items": 6493,
-          "status": "success"
-        },
-        {
-          "store": "026",
-          "subchain": "001",
-          "name": "תלפיות",
-          "city": "ירושלים",
-          "published": "2026-12-03T11:05:01+02:00",
-          "items": 6517,
-          "status": "success"
-        },
-        {
-          "store": "028",
-          "subchain": "001",
-          "name": "שמגר",
-          "city": "ירושלים",
-          "published": "2026-12-03T11:05:01+02:00",
-          "items": 6038,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 3,
-      "inventoryCount": 24,
-      "inventoryCitiesSample": [
-        "155",
-        "2006",
-        "2610",
+        "2530",
+        "2550",
         "2620",
-        "3000",
-        "3780",
-        "4000",
-        "5000",
-        "6100",
+        "6300",
         "6500",
+        "6600",
         "6900",
-        "70"
+        "7900",
+        "8300",
+        "8400"
       ]
     },
     {
@@ -152,43 +42,25 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "063",
+          "store": "018",
           "subchain": "000",
-          "name": "מורדות גילה",
+          "name": "גילה",
           "city": "ירושלים",
-          "published": "2026-12-03T03:04:08+02:00",
-          "items": 1273,
+          "published": "2026-12-04T03:03:38+02:00",
+          "items": 1888,
           "status": "success"
         },
         {
-          "store": "002",
+          "store": "003",
           "subchain": "000",
-          "name": "ים סוף מאה ואחד",
+          "name": "סנהדריה",
           "city": "ירושלים",
-          "published": "2026-12-03T03:04:08+02:00",
-          "items": 3295,
-          "status": "success"
-        },
-        {
-          "store": "013",
-          "subchain": "000",
-          "name": "מרכז כלל",
-          "city": "ירושלים",
-          "published": "2026-12-03T03:04:08+02:00",
-          "items": 4525,
-          "status": "success"
-        },
-        {
-          "store": "017",
-          "subchain": "000",
-          "name": "הר חוצבים",
-          "city": "ירושלים",
-          "published": "2026-12-03T03:04:08+02:00",
-          "items": 1997,
+          "published": "2026-12-04T03:03:38+02:00",
+          "items": 4436,
           "status": "success"
         }
       ],
-      "selectedBranches": 4,
+      "selectedBranches": 2,
       "inventoryCount": 38,
       "inventoryCitiesSample": [
         "0",
@@ -201,6 +73,37 @@
         "9000",
         "922"
       ]
+    },
+    {
+      "chain": "shuk-hayir",
+      "name": "שוק העיר",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 26,
+      "inventoryCitiesSample": [
+        "0",
+        "163",
+        "246",
+        "2630",
+        "3730",
+        "4702",
+        "6100",
+        "6500",
+        "6600",
+        "6900",
+        "70",
+        "7100"
+      ]
+    },
+    {
+      "chain": "victory",
+      "name": "ויקטורי",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: timed out"
     }
   ]
 }
