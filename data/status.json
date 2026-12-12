@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T23:42:12.039768+00:00",
+  "generatedAt": "2026-12-12T07:35:50.359070+00:00",
   "city": "ירושלים",
-  "adapterCount": 3,
-  "chainsWithSuccessfulDownloads": 0,
-  "storesDownloadedThisRun": 0,
-  "productsStored": 38726,
+  "adapterCount": 4,
+  "chainsWithSuccessfulDownloads": 4,
+  "storesDownloadedThisRun": 12,
+  "productsStored": 38752,
   "shards": 1038,
   "barcodeShards": 2655,
   "uniqueStoresCovered": 50,
@@ -13,49 +13,193 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "keshet-teamim",
-      "name": "קשת טעמים",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 28,
+      "chain": "rami-levy",
+      "name": "רמי לוי",
+      "status": "success",
+      "availableCityBranches": 11,
+      "stores": [
+        {
+          "store": "013",
+          "subchain": "001",
+          "name": "גבעת שאול",
+          "city": "ירושלים",
+          "published": "2026-12-12T06:00:06+02:00",
+          "items": 12167,
+          "status": "success"
+        },
+        {
+          "store": "022",
+          "subchain": "001",
+          "name": "כנפי נשרים",
+          "city": "ירושלים",
+          "published": "2026-12-12T06:00:06+02:00",
+          "items": 13354,
+          "status": "success"
+        },
+        {
+          "store": "705",
+          "subchain": "001",
+          "name": "בית הפירות קריית יוב",
+          "city": "ירושלים",
+          "published": "2026-12-12T00:10:13+02:00",
+          "items": 5188,
+          "status": "success"
+        },
+        {
+          "store": "001",
+          "subchain": "001",
+          "name": "תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-12T00:10:07+02:00",
+          "items": 12838,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 99,
       "inventoryCitiesSample": [
         "0",
-        "5000",
-        "7400"
+        "1015",
+        "1031",
+        "1034",
+        "1139",
+        "1165",
+        "1200",
+        "171",
+        "195",
+        "2400",
+        "246",
+        "2500"
       ]
     },
     {
-      "chain": "salach-dabach",
-      "name": "סאלח דבאח",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 12,
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "success",
+      "availableCityBranches": 1,
+      "stores": [
+        {
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-12T00:40:32+02:00",
+          "items": 11750,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 1,
+      "inventoryCount": 51,
       "inventoryCitiesSample": [
         "0"
       ]
     },
     {
-      "chain": "super-yuda",
-      "name": "סופר יודה",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 26,
+      "chain": "osher-ad",
+      "name": "אושר עד",
+      "status": "success",
+      "availableCityBranches": 3,
+      "stores": [
+        {
+          "store": "003",
+          "subchain": "001",
+          "name": "גבעת שאול",
+          "city": "ירושלים",
+          "published": "2026-12-12T08:00:09+02:00",
+          "items": 6452,
+          "status": "success"
+        },
+        {
+          "store": "026",
+          "subchain": "001",
+          "name": "תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-12T08:00:11+02:00",
+          "items": 6442,
+          "status": "success"
+        },
+        {
+          "store": "028",
+          "subchain": "001",
+          "name": "שמגר",
+          "city": "ירושלים",
+          "published": "2026-12-12T07:00:05+02:00",
+          "items": 5952,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 3,
+      "inventoryCount": 24,
       "inventoryCitiesSample": [
-        "1345",
-        "182",
-        "2650",
+        "155",
+        "2006",
+        "2610",
+        "2620",
+        "3000",
+        "3780",
+        "4000",
         "5000",
-        "587",
-        "6400",
-        "6600",
-        "7900",
-        "8300"
+        "6100",
+        "6500",
+        "6900",
+        "70"
+      ]
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "063",
+          "subchain": "000",
+          "name": "מורדות גילה",
+          "city": "ירושלים",
+          "published": "2026-12-12T03:04:56+02:00",
+          "items": 1393,
+          "status": "success"
+        },
+        {
+          "store": "002",
+          "subchain": "000",
+          "name": "ים סוף מאה ואחד",
+          "city": "ירושלים",
+          "published": "2026-12-12T03:04:56+02:00",
+          "items": 3653,
+          "status": "success"
+        },
+        {
+          "store": "021",
+          "subchain": "000",
+          "name": "שמואל הנביא",
+          "city": "ירושלים",
+          "published": "2026-12-12T03:04:56+02:00",
+          "items": 2897,
+          "status": "success"
+        },
+        {
+          "store": "022",
+          "subchain": "000",
+          "name": "בית ישראל",
+          "city": "ירושלים",
+          "published": "2026-12-12T03:04:56+02:00",
+          "items": 2681,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
+      "inventoryCitiesSample": [
+        "0",
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
       ]
     }
   ]
