@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T22:16:24.175204+00:00",
+  "generatedAt": "2026-12-15T12:04:14.041056+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 3,
-  "storesDownloadedThisRun": 8,
-  "productsStored": 32544,
+  "chainsWithSuccessfulDownloads": 2,
+  "storesDownloadedThisRun": 3,
+  "productsStored": 32532,
   "shards": 939,
   "barcodeShards": 1931,
   "uniqueStoresCovered": 37,
@@ -13,106 +13,54 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "partial",
-      "availableCityBranches": 11,
-      "stores": [
-        {
-          "store": "048",
-          "subchain": "001",
-          "name": "עטרות",
-          "city": "ירושלים",
-          "published": "2026-12-15T00:10:07+02:00",
-          "items": 14248,
-          "status": "success"
-        },
-        {
-          "store": "700",
-          "subchain": "001",
-          "name": "בית הפירות פסגת זאב",
-          "city": "ירושלים",
-          "published": "2026-12-15T00:10:19+02:00",
-          "items": 4402,
-          "status": "success"
-        },
-        {
-          "store": "706",
-          "subchain": "001",
-          "name": "ב.הפירות ארמון הנציב",
-          "city": "ירושלים",
-          "published": "2026-12-15T00:10:02+02:00",
-          "items": 5436,
-          "status": "success"
-        },
-        {
-          "store": "001",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/001"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 99,
+      "chain": "good-pharm",
+      "name": "גוד פארם",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 85,
       "inventoryCitiesSample": [
         "0",
-        "1015",
+        "1020",
         "1031",
-        "1034",
+        "1049",
+        "1061",
         "1139",
-        "1165",
-        "1200",
-        "171",
-        "195",
-        "2400",
         "246",
-        "2500"
-      ]
-    },
-    {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "success",
-      "availableCityBranches": 1,
-      "stores": [
-        {
-          "store": "020",
-          "subchain": "001",
-          "name": "ירושלים תלפיות",
-          "city": "ירושלים",
-          "published": "2026-12-14T00:40:32+02:00",
-          "items": 11749,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 1,
-      "inventoryCount": 51,
-      "inventoryCitiesSample": [
-        "0"
+        "2500",
+        "2530",
+        "2600",
+        "2610",
+        "2620"
       ]
     },
     {
       "chain": "osher-ad",
       "name": "אושר עד",
-      "status": "failed",
+      "status": "success",
       "availableCityBranches": 3,
       "stores": [
         {
-          "store": "028",
-          "status": "failed",
-          "error": "No PriceFull for osher-ad/028"
-        },
-        {
           "store": "003",
-          "status": "failed",
-          "error": "No PriceFull for osher-ad/003"
+          "subchain": "001",
+          "name": "גבעת שאול",
+          "city": "ירושלים",
+          "published": "2026-12-15T11:05:01+02:00",
+          "items": 6435,
+          "status": "success"
         },
         {
           "store": "026",
-          "status": "failed",
-          "error": "No PriceFull for osher-ad/026"
+          "subchain": "001",
+          "name": "תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-15T11:05:02+02:00",
+          "items": 6440,
+          "status": "success"
         }
       ],
-      "selectedBranches": 3,
+      "selectedBranches": 2,
       "inventoryCount": 24,
       "inventoryCitiesSample": [
         "155",
@@ -130,60 +78,48 @@
       ]
     },
     {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
+      "chain": "super-cofix",
+      "name": "סופר קופיקס",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 34,
+      "inventoryCitiesSample": [
+        "unknown",
+        "אור יהודה",
+        "אשדוד",
+        "אשקלון",
+        "באר שבע",
+        "גבעת שמואל",
+        "גבעתיים",
+        "הוד השרון",
+        "הרצליה",
+        "חדרה",
+        "חולון",
+        "כפר סבא"
+      ]
+    },
+    {
+      "chain": "yochananof",
+      "name": "יוחננוף",
       "status": "success",
-      "availableCityBranches": 19,
+      "availableCityBranches": 1,
       "stores": [
         {
-          "store": "062",
-          "subchain": "000",
-          "name": "נווה יעקב (אביר יעקב)",
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-14T03:04:54+02:00",
-          "items": 2091,
-          "status": "success"
-        },
-        {
-          "store": "002",
-          "subchain": "000",
-          "name": "ים סוף מאה ואחד",
-          "city": "ירושלים",
-          "published": "2026-12-14T03:04:54+02:00",
-          "items": 3478,
-          "status": "success"
-        },
-        {
-          "store": "021",
-          "subchain": "000",
-          "name": "שמואל הנביא",
-          "city": "ירושלים",
-          "published": "2026-12-14T03:04:54+02:00",
-          "items": 2816,
-          "status": "success"
-        },
-        {
-          "store": "022",
-          "subchain": "000",
-          "name": "בית ישראל",
-          "city": "ירושלים",
-          "published": "2026-12-14T03:04:54+02:00",
-          "items": 2514,
+          "published": "2026-12-15T00:40:32+02:00",
+          "items": 11732,
           "status": "success"
         }
       ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
+      "selectedBranches": 1,
+      "inventoryCount": 51,
       "inventoryCitiesSample": [
-        "0",
-        "3000",
-        "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
+        "0"
       ]
     }
   ]
