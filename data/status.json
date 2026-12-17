@@ -1,25 +1,17 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T19:46:51.421819+00:00",
+  "generatedAt": "2026-12-17T23:30:37.147084+00:00",
   "city": "ירושלים",
-  "adapterCount": 3,
-  "chainsWithSuccessfulDownloads": 2,
-  "storesDownloadedThisRun": 3,
-  "productsStored": 37039,
+  "adapterCount": 4,
+  "chainsWithSuccessfulDownloads": 3,
+  "storesDownloadedThisRun": 9,
+  "productsStored": 37037,
   "shards": 1021,
-  "barcodeShards": 2503,
+  "barcodeShards": 2507,
   "uniqueStoresCovered": 44,
   "uniqueChainsCovered": 10,
   "completeNationwide": false,
   "reports": [
-    {
-      "chain": "het-cohen",
-      "name": "ח. כהן",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: timed out"
-    },
     {
       "chain": "rami-levy",
       "name": "רמי לוי",
@@ -27,25 +19,43 @@
       "availableCityBranches": 11,
       "stores": [
         {
-          "store": "013",
+          "store": "705",
           "subchain": "001",
-          "name": "גבעת שאול",
+          "name": "בית הפירות קריית יוב",
           "city": "ירושלים",
-          "published": "2026-12-17T18:00:10+02:00",
-          "items": 12163,
+          "published": "2026-12-18T00:10:00+02:00",
+          "items": 5179,
           "status": "success"
         },
         {
-          "store": "022",
+          "store": "001",
           "subchain": "001",
-          "name": "כנפי נשרים",
+          "name": "תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-17T18:00:28+02:00",
-          "items": 13410,
+          "published": "2026-12-18T00:10:05+02:00",
+          "items": 12845,
+          "status": "success"
+        },
+        {
+          "store": "048",
+          "subchain": "001",
+          "name": "עטרות",
+          "city": "ירושלים",
+          "published": "2026-12-18T00:10:13+02:00",
+          "items": 14237,
+          "status": "success"
+        },
+        {
+          "store": "700",
+          "subchain": "001",
+          "name": "בית הפירות פסגת זאב",
+          "city": "ירושלים",
+          "published": "2026-12-18T00:10:18+02:00",
+          "items": 4395,
           "status": "success"
         }
       ],
-      "selectedBranches": 2,
+      "selectedBranches": 4,
       "inventoryCount": 99,
       "inventoryCitiesSample": [
         "0",
@@ -63,41 +73,121 @@
       ]
     },
     {
-      "chain": "super-sapir",
-      "name": "סופר ספיר",
-      "status": "partial",
-      "availableCityBranches": 11,
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "success",
+      "availableCityBranches": 1,
       "stores": [
         {
-          "store": "111",
-          "subchain": "012",
-          "name": "וולט בית הנציב",
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-17T06:47:28+02:00",
-          "items": 4154,
+          "published": "2026-12-18T00:40:32+02:00",
+          "items": 11734,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 1,
+      "inventoryCount": 52,
+      "inventoryCitiesSample": [
+        "0"
+      ]
+    },
+    {
+      "chain": "osher-ad",
+      "name": "אושר עד",
+      "status": "failed",
+      "availableCityBranches": 3,
+      "stores": [
+        {
+          "store": "003",
+          "status": "failed",
+          "error": "No PriceFull for osher-ad/003"
+        },
+        {
+          "store": "026",
+          "status": "failed",
+          "error": "No PriceFull for osher-ad/026"
+        },
+        {
+          "store": "028",
+          "status": "failed",
+          "error": "No PriceFull for osher-ad/028"
+        }
+      ],
+      "selectedBranches": 3,
+      "inventoryCount": 24,
+      "inventoryCitiesSample": [
+        "155",
+        "2006",
+        "2610",
+        "2620",
+        "3000",
+        "3780",
+        "4000",
+        "5000",
+        "6100",
+        "6500",
+        "6900",
+        "70"
+      ]
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "017",
+          "subchain": "000",
+          "name": "הר חוצבים",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 2011,
           "status": "success"
         },
         {
-          "store": "121",
-          "status": "failed",
-          "error": "No PriceFull for super-sapir/121"
+          "store": "018",
+          "subchain": "000",
+          "name": "גילה",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 1853,
+          "status": "success"
+        },
+        {
+          "store": "020",
+          "subchain": "000",
+          "name": "הילל",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 2724,
+          "status": "success"
+        },
+        {
+          "store": "002",
+          "subchain": "000",
+          "name": "ים סוף מאה ואחד",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 3381,
+          "status": "success"
         }
       ],
-      "selectedBranches": 2,
-      "inventoryCount": 131,
+      "selectedBranches": 4,
+      "inventoryCount": 38,
       "inventoryCitiesSample": [
         "0",
-        "1020",
-        "1031",
-        "1113",
-        "1200",
-        "1309",
-        "1401",
-        "1731",
-        "182",
-        "229",
-        "2400",
-        "2550"
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
       ]
     }
   ]
