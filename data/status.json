@@ -1,103 +1,75 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T13:21:53.293272+00:00",
+  "generatedAt": "2026-12-17T14:10:29.611076+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 2,
-  "storesDownloadedThisRun": 3,
-  "productsStored": 36449,
+  "chainsWithSuccessfulDownloads": 4,
+  "storesDownloadedThisRun": 12,
+  "productsStored": 36445,
   "shards": 1014,
-  "barcodeShards": 2484,
+  "barcodeShards": 2483,
   "uniqueStoresCovered": 43,
   "uniqueChainsCovered": 9,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "good-pharm",
-      "name": "גוד פארם",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 85,
-      "inventoryCitiesSample": [
-        "0",
-        "1020",
-        "1031",
-        "1049",
-        "1061",
-        "1139",
-        "246",
-        "2500",
-        "2530",
-        "2600",
-        "2610",
-        "2620"
-      ]
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
+      "chain": "rami-levy",
+      "name": "רמי לוי",
       "status": "success",
-      "availableCityBranches": 3,
+      "availableCityBranches": 11,
       "stores": [
         {
-          "store": "003",
+          "store": "048",
           "subchain": "001",
-          "name": "גבעת שאול",
+          "name": "עטרות",
           "city": "ירושלים",
-          "published": "2026-12-17T14:05:01+02:00",
-          "items": 6417,
+          "published": "2026-12-17T12:00:12+02:00",
+          "items": 14242,
           "status": "success"
         },
         {
-          "store": "026",
+          "store": "700",
+          "subchain": "001",
+          "name": "בית הפירות פסגת זאב",
+          "city": "ירושלים",
+          "published": "2026-12-17T12:00:06+02:00",
+          "items": 4405,
+          "status": "success"
+        },
+        {
+          "store": "706",
+          "subchain": "001",
+          "name": "ב.הפירות ארמון הנציב",
+          "city": "ירושלים",
+          "published": "2026-12-17T00:10:11+02:00",
+          "items": 5435,
+          "status": "success"
+        },
+        {
+          "store": "001",
           "subchain": "001",
           "name": "תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-17T14:05:02+02:00",
-          "items": 6433,
+          "published": "2026-12-17T12:15:00+02:00",
+          "items": 12838,
           "status": "success"
         }
       ],
-      "selectedBranches": 2,
-      "inventoryCount": 24,
+      "selectedBranches": 4,
+      "inventoryCount": 99,
       "inventoryCitiesSample": [
-        "155",
-        "2006",
-        "2610",
-        "2620",
-        "3000",
-        "3780",
-        "4000",
-        "5000",
-        "6100",
-        "6500",
-        "6900",
-        "70"
-      ]
-    },
-    {
-      "chain": "super-cofix",
-      "name": "סופר קופיקס",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 34,
-      "inventoryCitiesSample": [
-        "unknown",
-        "אור יהודה",
-        "אשדוד",
-        "אשקלון",
-        "באר שבע",
-        "גבעת שמואל",
-        "גבעתיים",
-        "הוד השרון",
-        "הרצליה",
-        "חדרה",
-        "חולון",
-        "כפר סבא"
+        "0",
+        "1015",
+        "1031",
+        "1034",
+        "1139",
+        "1165",
+        "1200",
+        "171",
+        "195",
+        "2400",
+        "246",
+        "2500"
       ]
     },
     {
@@ -120,6 +92,114 @@
       "inventoryCount": 52,
       "inventoryCitiesSample": [
         "0"
+      ]
+    },
+    {
+      "chain": "osher-ad",
+      "name": "אושר עד",
+      "status": "success",
+      "availableCityBranches": 3,
+      "stores": [
+        {
+          "store": "028",
+          "subchain": "001",
+          "name": "שמגר",
+          "city": "ירושלים",
+          "published": "2026-12-17T14:05:01+02:00",
+          "items": 5927,
+          "status": "success"
+        },
+        {
+          "store": "003",
+          "subchain": "001",
+          "name": "גבעת שאול",
+          "city": "ירושלים",
+          "published": "2026-12-17T14:05:01+02:00",
+          "items": 6417,
+          "status": "success"
+        },
+        {
+          "store": "026",
+          "subchain": "001",
+          "name": "תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-17T14:05:02+02:00",
+          "items": 6433,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 3,
+      "inventoryCount": 24,
+      "inventoryCitiesSample": [
+        "155",
+        "2006",
+        "2610",
+        "2620",
+        "3000",
+        "3780",
+        "4000",
+        "5000",
+        "6100",
+        "6500",
+        "6900",
+        "70"
+      ]
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "063",
+          "subchain": "000",
+          "name": "מורדות גילה",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 1185,
+          "status": "success"
+        },
+        {
+          "store": "003",
+          "subchain": "000",
+          "name": "סנהדריה",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 4325,
+          "status": "success"
+        },
+        {
+          "store": "023",
+          "subchain": "000",
+          "name": "קק\"ל",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 1987,
+          "status": "success"
+        },
+        {
+          "store": "004",
+          "subchain": "000",
+          "name": "פסגת זאב",
+          "city": "ירושלים",
+          "published": "2026-12-17T03:05:53+02:00",
+          "items": 1304,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
+      "inventoryCitiesSample": [
+        "0",
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
       ]
     }
   ]
