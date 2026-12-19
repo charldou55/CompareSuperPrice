@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T07:43:44.826518+00:00",
+  "generatedAt": "2026-12-19T12:26:45.079796+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 2,
-  "storesDownloadedThisRun": 7,
+  "chainsWithSuccessfulDownloads": 1,
+  "storesDownloadedThisRun": 1,
   "productsStored": 38381,
   "shards": 1042,
   "barcodeShards": 2610,
@@ -13,61 +13,32 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "failed",
-      "availableCityBranches": 11,
-      "stores": [
-        {
-          "store": "048",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/048"
-        },
-        {
-          "store": "700",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/700"
-        },
-        {
-          "store": "705",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/705"
-        },
-        {
-          "store": "001",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/001"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 99,
-      "inventoryCitiesSample": [
-        "0",
-        "1015",
-        "1031",
-        "1034",
-        "1139",
-        "1165",
-        "1200",
-        "171",
-        "195",
-        "2400",
-        "246",
-        "2500"
-      ]
-    },
-    {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "failed",
+      "chain": "good-pharm",
+      "name": "גוד פארם",
+      "status": "no_jerusalem_stores",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
+      "selectedBranches": 0,
+      "inventoryCount": 85,
+      "inventoryCitiesSample": [
+        "0",
+        "1020",
+        "1031",
+        "1049",
+        "1061",
+        "1139",
+        "246",
+        "2500",
+        "2530",
+        "2600",
+        "2610",
+        "2620"
+      ]
     },
     {
       "chain": "osher-ad",
       "name": "אושר עד",
-      "status": "success",
+      "status": "partial",
       "availableCityBranches": 3,
       "stores": [
         {
@@ -75,30 +46,17 @@
           "subchain": "001",
           "name": "גבעת שאול",
           "city": "ירושלים",
-          "published": "2026-12-19T08:00:18+02:00",
+          "published": "2026-12-19T14:05:01+02:00",
           "items": 6420,
           "status": "success"
         },
         {
           "store": "026",
-          "subchain": "001",
-          "name": "תלפיות",
-          "city": "ירושלים",
-          "published": "2026-12-19T08:00:11+02:00",
-          "items": 6428,
-          "status": "success"
-        },
-        {
-          "store": "028",
-          "subchain": "001",
-          "name": "שמגר",
-          "city": "ירושלים",
-          "published": "2026-12-19T07:00:06+02:00",
-          "items": 5926,
-          "status": "success"
+          "status": "failed",
+          "error": "not valid XML: no element found: line 1, column 0"
         }
       ],
-      "selectedBranches": 3,
+      "selectedBranches": 2,
       "inventoryCount": 24,
       "inventoryCitiesSample": [
         "155",
@@ -116,61 +74,35 @@
       ]
     },
     {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
-      "status": "success",
-      "availableCityBranches": 19,
-      "stores": [
-        {
-          "store": "044",
-          "subchain": "000",
-          "name": "שמעון חכם",
-          "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 1929,
-          "status": "success"
-        },
-        {
-          "store": "003",
-          "subchain": "000",
-          "name": "סנהדריה",
-          "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 4498,
-          "status": "success"
-        },
-        {
-          "store": "007",
-          "subchain": "000",
-          "name": "משה דיין",
-          "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 2363,
-          "status": "success"
-        },
-        {
-          "store": "009",
-          "subchain": "000",
-          "name": "גבעת מרדכי",
-          "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 2982,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
+      "chain": "super-cofix",
+      "name": "סופר קופיקס",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 34,
       "inventoryCitiesSample": [
-        "0",
-        "3000",
-        "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
+        "unknown",
+        "אור יהודה",
+        "אשדוד",
+        "אשקלון",
+        "באר שבע",
+        "גבעת שמואל",
+        "גבעתיים",
+        "הוד השרון",
+        "הרצליה",
+        "חדרה",
+        "חולון",
+        "כפר סבא"
       ]
+    },
+    {
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
     }
   ]
 }
