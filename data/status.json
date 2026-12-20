@@ -1,96 +1,73 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T17:09:31.109653+00:00",
+  "generatedAt": "2026-12-20T19:23:24.896950+00:00",
   "city": "ירושלים",
-  "adapterCount": 4,
+  "adapterCount": 3,
   "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 4,
-  "productsStored": 38414,
-  "shards": 1041,
-  "barcodeShards": 2613,
-  "uniqueStoresCovered": 51,
+  "storesDownloadedThisRun": 2,
+  "productsStored": 39347,
+  "shards": 1056,
+  "barcodeShards": 2660,
+  "uniqueStoresCovered": 53,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
+    {
+      "chain": "het-cohen",
+      "name": "ח. כהן",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: timed out"
+    },
     {
       "chain": "rami-levy",
       "name": "רמי לוי",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 113] No route to host"
+      "error": "rami-levy: no Stores file"
     },
     {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 113] No route to host"
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 113] No route to host"
-    },
-    {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
+      "chain": "super-sapir",
+      "name": "סופר ספיר",
       "status": "success",
-      "availableCityBranches": 19,
+      "availableCityBranches": 11,
       "stores": [
         {
-          "store": "063",
-          "subchain": "000",
-          "name": "מורדות גילה",
+          "store": "044",
+          "subchain": "016",
+          "name": "יובל אורוגוואי ת.",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 1292,
+          "published": "2026-12-20T06:37:47+02:00",
+          "items": 1203,
           "status": "success"
         },
         {
-          "store": "006",
-          "subchain": "000",
-          "name": "ירמיהו אחד",
+          "store": "054",
+          "subchain": "010",
+          "name": "נטו ח. רמות* ת.",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2769,
-          "status": "success"
-        },
-        {
-          "store": "017",
-          "subchain": "000",
-          "name": "הר חוצבים",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2027,
-          "status": "success"
-        },
-        {
-          "store": "018",
-          "subchain": "000",
-          "name": "גילה",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 1877,
+          "published": "2026-12-20T06:37:47+02:00",
+          "items": 6487,
           "status": "success"
         }
       ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
+      "selectedBranches": 2,
+      "inventoryCount": 131,
       "inventoryCitiesSample": [
         "0",
-        "3000",
-        "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
+        "1020",
+        "1031",
+        "1113",
+        "1200",
+        "1309",
+        "1401",
+        "1731",
+        "182",
+        "229",
+        "2400",
+        "2550"
       ]
     }
   ]
