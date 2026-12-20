@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T00:43:01.446501+00:00",
+  "generatedAt": "2026-12-20T05:14:39.866268+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 4,
-  "productsStored": 38466,
+  "storesDownloadedThisRun": 2,
+  "productsStored": 38463,
   "shards": 1042,
   "barcodeShards": 2615,
   "uniqueStoresCovered": 51,
@@ -13,28 +13,27 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "failed",
+      "chain": "city-market",
+      "name": "סיטי מרקט",
+      "status": "no_jerusalem_stores",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
-    },
-    {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "not valid XML: syntax error: line 1, column 0"
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
+      "selectedBranches": 0,
+      "inventoryCount": 73,
+      "inventoryCitiesSample": [
+        "0",
+        "1200",
+        "2530",
+        "2550",
+        "2620",
+        "6300",
+        "6500",
+        "6600",
+        "6900",
+        "7900",
+        "8300",
+        "8400"
+      ]
     },
     {
       "chain": "maayan-2000",
@@ -43,43 +42,25 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "020",
+          "store": "007",
           "subchain": "000",
-          "name": "הילל",
+          "name": "משה דיין",
           "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 2879,
+          "published": "2026-12-20T03:05:34+02:00",
+          "items": 2314,
           "status": "success"
         },
         {
-          "store": "021",
+          "store": "009",
           "subchain": "000",
-          "name": "שמואל הנביא",
+          "name": "גבעת מרדכי",
           "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 2933,
-          "status": "success"
-        },
-        {
-          "store": "022",
-          "subchain": "000",
-          "name": "בית ישראל",
-          "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 2806,
-          "status": "success"
-        },
-        {
-          "store": "003",
-          "subchain": "000",
-          "name": "סנהדריה",
-          "city": "ירושלים",
-          "published": "2026-12-19T03:05:40+02:00",
-          "items": 4498,
+          "published": "2026-12-20T03:05:34+02:00",
+          "items": 2823,
           "status": "success"
         }
       ],
-      "selectedBranches": 4,
+      "selectedBranches": 2,
       "inventoryCount": 38,
       "inventoryCitiesSample": [
         "0",
@@ -92,6 +73,37 @@
         "9000",
         "922"
       ]
+    },
+    {
+      "chain": "shuk-hayir",
+      "name": "שוק העיר",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 26,
+      "inventoryCitiesSample": [
+        "0",
+        "163",
+        "246",
+        "2630",
+        "3730",
+        "4702",
+        "6100",
+        "6500",
+        "6600",
+        "6900",
+        "70",
+        "7100"
+      ]
+    },
+    {
+      "chain": "victory",
+      "name": "ויקטורי",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: timed out"
     }
   ]
 }
