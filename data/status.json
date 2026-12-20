@@ -1,25 +1,17 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T19:23:24.896950+00:00",
+  "generatedAt": "2026-12-20T21:26:16.842798+00:00",
   "city": "ירושלים",
-  "adapterCount": 3,
+  "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 2,
-  "productsStored": 39347,
-  "shards": 1056,
-  "barcodeShards": 2660,
+  "storesDownloadedThisRun": 4,
+  "productsStored": 39330,
+  "shards": 1057,
+  "barcodeShards": 2657,
   "uniqueStoresCovered": 53,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
-    {
-      "chain": "het-cohen",
-      "name": "ח. כהן",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: timed out"
-    },
     {
       "chain": "rami-levy",
       "name": "רמי לוי",
@@ -29,45 +21,76 @@
       "error": "rami-levy: no Stores file"
     },
     {
-      "chain": "super-sapir",
-      "name": "סופר ספיר",
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "yochananof: no Stores file"
+    },
+    {
+      "chain": "osher-ad",
+      "name": "אושר עד",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "osher-ad: no Stores file"
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
       "status": "success",
-      "availableCityBranches": 11,
+      "availableCityBranches": 19,
       "stores": [
         {
-          "store": "044",
-          "subchain": "016",
-          "name": "יובל אורוגוואי ת.",
+          "store": "043",
+          "subchain": "000",
+          "name": "השישה עשר",
           "city": "ירושלים",
-          "published": "2026-12-20T06:37:47+02:00",
-          "items": 1203,
+          "published": "2026-12-20T03:05:34+02:00",
+          "items": 1650,
           "status": "success"
         },
         {
-          "store": "054",
-          "subchain": "010",
-          "name": "נטו ח. רמות* ת.",
+          "store": "003",
+          "subchain": "000",
+          "name": "סנהדריה",
           "city": "ירושלים",
-          "published": "2026-12-20T06:37:47+02:00",
-          "items": 6487,
+          "published": "2026-12-20T03:05:34+02:00",
+          "items": 4361,
+          "status": "success"
+        },
+        {
+          "store": "020",
+          "subchain": "000",
+          "name": "הילל",
+          "city": "ירושלים",
+          "published": "2026-12-20T03:05:34+02:00",
+          "items": 2703,
+          "status": "success"
+        },
+        {
+          "store": "021",
+          "subchain": "000",
+          "name": "שמואל הנביא",
+          "city": "ירושלים",
+          "published": "2026-12-20T03:05:34+02:00",
+          "items": 2824,
           "status": "success"
         }
       ],
-      "selectedBranches": 2,
-      "inventoryCount": 131,
+      "selectedBranches": 4,
+      "inventoryCount": 38,
       "inventoryCitiesSample": [
         "0",
-        "1020",
-        "1031",
-        "1113",
-        "1200",
-        "1309",
-        "1401",
-        "1731",
-        "182",
-        "229",
-        "2400",
-        "2550"
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
       ]
     }
   ]
