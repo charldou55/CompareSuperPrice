@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T23:55:21.785180+00:00",
+  "generatedAt": "2026-12-20T00:43:01.446501+00:00",
   "city": "ירושלים",
-  "adapterCount": 3,
-  "chainsWithSuccessfulDownloads": 0,
-  "storesDownloadedThisRun": 0,
+  "adapterCount": 4,
+  "chainsWithSuccessfulDownloads": 1,
+  "storesDownloadedThisRun": 4,
   "productsStored": 38466,
   "shards": 1042,
   "barcodeShards": 2615,
@@ -13,28 +13,85 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "keshet-teamim",
-      "name": "קשת טעמים",
+      "chain": "rami-levy",
+      "name": "רמי לוי",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
       "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
     },
     {
-      "chain": "salach-dabach",
-      "name": "סאלח דבאח",
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "not valid XML: syntax error: line 1, column 0"
+    },
+    {
+      "chain": "osher-ad",
+      "name": "אושר עד",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
       "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
     },
     {
-      "chain": "super-yuda",
-      "name": "סופר יודה",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "020",
+          "subchain": "000",
+          "name": "הילל",
+          "city": "ירושלים",
+          "published": "2026-12-19T03:05:40+02:00",
+          "items": 2879,
+          "status": "success"
+        },
+        {
+          "store": "021",
+          "subchain": "000",
+          "name": "שמואל הנביא",
+          "city": "ירושלים",
+          "published": "2026-12-19T03:05:40+02:00",
+          "items": 2933,
+          "status": "success"
+        },
+        {
+          "store": "022",
+          "subchain": "000",
+          "name": "בית ישראל",
+          "city": "ירושלים",
+          "published": "2026-12-19T03:05:40+02:00",
+          "items": 2806,
+          "status": "success"
+        },
+        {
+          "store": "003",
+          "subchain": "000",
+          "name": "סנהדריה",
+          "city": "ירושלים",
+          "published": "2026-12-19T03:05:40+02:00",
+          "items": 4498,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
+      "inventoryCitiesSample": [
+        "0",
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
+      ]
     }
   ]
 }
