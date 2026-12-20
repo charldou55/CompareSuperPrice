@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T06:03:23.658836+00:00",
+  "generatedAt": "2026-12-20T11:57:24.562229+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 2,
-  "storesDownloadedThisRun": 6,
-  "productsStored": 38456,
-  "shards": 1042,
+  "chainsWithSuccessfulDownloads": 1,
+  "storesDownloadedThisRun": 4,
+  "productsStored": 38431,
+  "shards": 1041,
   "barcodeShards": 2614,
   "uniqueStoresCovered": 51,
   "uniqueChainsCovered": 11,
@@ -15,54 +15,10 @@
     {
       "chain": "rami-levy",
       "name": "רמי לוי",
-      "status": "partial",
-      "availableCityBranches": 11,
-      "stores": [
-        {
-          "store": "706",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/706"
-        },
-        {
-          "store": "001",
-          "status": "failed",
-          "error": "No PriceFull for rami-levy/001"
-        },
-        {
-          "store": "013",
-          "subchain": "001",
-          "name": "גבעת שאול",
-          "city": "ירושלים",
-          "published": "2026-12-20T06:00:06+02:00",
-          "items": 12145,
-          "status": "success"
-        },
-        {
-          "store": "022",
-          "subchain": "001",
-          "name": "כנפי נשרים",
-          "city": "ירושלים",
-          "published": "2026-12-20T06:00:06+02:00",
-          "items": 13403,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 99,
-      "inventoryCitiesSample": [
-        "0",
-        "1015",
-        "1031",
-        "1034",
-        "1139",
-        "1165",
-        "1200",
-        "171",
-        "195",
-        "2400",
-        "246",
-        "2500"
-      ]
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: timed out"
     },
     {
       "chain": "yochananof",
@@ -70,7 +26,7 @@
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "not valid XML: syntax error: line 1, column 0"
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: timed out"
     },
     {
       "chain": "osher-ad",
@@ -78,7 +34,7 @@
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "not valid XML: not well-formed (invalid token): line 1, column 8"
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: timed out"
     },
     {
       "chain": "maayan-2000",
@@ -87,39 +43,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "044",
+          "store": "062",
           "subchain": "000",
-          "name": "שמעון חכם",
+          "name": "נווה יעקב (אביר יעקב)",
           "city": "ירושלים",
           "published": "2026-12-20T03:05:34+02:00",
-          "items": 1806,
+          "items": 2080,
           "status": "success"
         },
         {
-          "store": "001",
+          "store": "002",
           "subchain": "000",
-          "name": "רכס",
+          "name": "ים סוף מאה ואחד",
           "city": "ירושלים",
           "published": "2026-12-20T03:05:34+02:00",
-          "items": 1504,
+          "items": 3245,
           "status": "success"
         },
         {
-          "store": "004",
+          "store": "011",
           "subchain": "000",
-          "name": "פסגת זאב",
+          "name": "הר חומה",
           "city": "ירושלים",
           "published": "2026-12-20T03:05:34+02:00",
-          "items": 1314,
+          "items": 2277,
           "status": "success"
         },
         {
-          "store": "023",
+          "store": "013",
           "subchain": "000",
-          "name": "קק\"ל",
+          "name": "מרכז כלל",
           "city": "ירושלים",
           "published": "2026-12-20T03:05:34+02:00",
-          "items": 2002,
+          "items": 4624,
           "status": "success"
         }
       ],
