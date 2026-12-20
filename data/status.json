@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T11:57:24.562229+00:00",
+  "generatedAt": "2026-12-20T12:32:24.364664+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 4,
+  "chainsWithSuccessfulDownloads": 0,
+  "storesDownloadedThisRun": 0,
   "productsStored": 38431,
   "shards": 1041,
   "barcodeShards": 2614,
@@ -13,8 +13,39 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
+      "chain": "good-pharm",
+      "name": "גוד פארם",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 85,
+      "inventoryCitiesSample": [
+        "0",
+        "1020",
+        "1031",
+        "1049",
+        "1061",
+        "1139",
+        "246",
+        "2500",
+        "2530",
+        "2600",
+        "2610",
+        "2620"
+      ]
+    },
+    {
+      "chain": "osher-ad",
+      "name": "אושר עד",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: timed out"
+    },
+    {
+      "chain": "super-cofix",
+      "name": "סופר קופיקס",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
@@ -27,71 +58,6 @@
       "availableCityBranches": 0,
       "stores": [],
       "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: timed out"
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: timed out"
-    },
-    {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
-      "status": "success",
-      "availableCityBranches": 19,
-      "stores": [
-        {
-          "store": "062",
-          "subchain": "000",
-          "name": "נווה יעקב (אביר יעקב)",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2080,
-          "status": "success"
-        },
-        {
-          "store": "002",
-          "subchain": "000",
-          "name": "ים סוף מאה ואחד",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 3245,
-          "status": "success"
-        },
-        {
-          "store": "011",
-          "subchain": "000",
-          "name": "הר חומה",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2277,
-          "status": "success"
-        },
-        {
-          "store": "013",
-          "subchain": "000",
-          "name": "מרכז כלל",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 4624,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
-      "inventoryCitiesSample": [
-        "0",
-        "3000",
-        "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
-      ]
     }
   ]
 }
