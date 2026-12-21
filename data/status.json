@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T17:49:17.743492+00:00",
+  "generatedAt": "2026-12-21T21:08:49.526699+00:00",
   "city": "ירושלים",
-  "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 2,
-  "storesDownloadedThisRun": 5,
-  "productsStored": 39425,
+  "adapterCount": 3,
+  "chainsWithSuccessfulDownloads": 0,
+  "storesDownloadedThisRun": 0,
+  "productsStored": 39424,
   "shards": 1058,
   "barcodeShards": 2663,
   "uniqueStoresCovered": 54,
@@ -13,99 +13,38 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "failed",
+      "chain": "keshet-teamim",
+      "name": "קשת טעמים",
+      "status": "no_jerusalem_stores",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "rami-levy: no Stores file"
+      "selectedBranches": 0,
+      "inventoryCount": 28,
+      "inventoryCitiesSample": [
+        "0",
+        "5000",
+        "7400"
+      ]
     },
     {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "success",
-      "availableCityBranches": 1,
-      "stores": [
-        {
-          "store": "020",
-          "subchain": "001",
-          "name": "ירושלים תלפיות",
-          "city": "ירושלים",
-          "published": "2026-12-21T00:40:33+02:00",
-          "items": 11721,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 1,
-      "inventoryCount": 52,
+      "chain": "salach-dabach",
+      "name": "סאלח דבאח",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 12,
       "inventoryCitiesSample": [
         "0"
       ]
     },
     {
-      "chain": "osher-ad",
-      "name": "אושר עד",
+      "chain": "super-yuda",
+      "name": "סופר יודה",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "osher-ad: no Stores file"
-    },
-    {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
-      "status": "success",
-      "availableCityBranches": 19,
-      "stores": [
-        {
-          "store": "011",
-          "subchain": "000",
-          "name": "הר חומה",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 2243,
-          "status": "success"
-        },
-        {
-          "store": "013",
-          "subchain": "000",
-          "name": "מרכז כלל",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 4645,
-          "status": "success"
-        },
-        {
-          "store": "062",
-          "subchain": "000",
-          "name": "נווה יעקב (אביר יעקב)",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 2123,
-          "status": "success"
-        },
-        {
-          "store": "006",
-          "subchain": "000",
-          "name": "ירמיהו אחד",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 2801,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
-      "inventoryCitiesSample": [
-        "0",
-        "3000",
-        "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
-      ]
+      "error": "cerberus: login rejected for user 'yuda_ho'"
     }
   ]
 }
