@@ -1,97 +1,113 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T21:26:16.842798+00:00",
+  "generatedAt": "2026-12-21T00:28:56.635642+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 1,
+  "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 4,
-  "productsStored": 39330,
-  "shards": 1057,
-  "barcodeShards": 2657,
-  "uniqueStoresCovered": 53,
+  "productsStored": 39436,
+  "shards": 1058,
+  "barcodeShards": 2664,
+  "uniqueStoresCovered": 54,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
+      "chain": "carrefour",
+      "name": "קרפור",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "rami-levy: no Stores file"
+      "error": "GET https://prices.carrefour.co.il/ failed after 3 attempts: timed out"
     },
     {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "yochananof: no Stores file"
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "osher-ad: no Stores file"
-    },
-    {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
+      "chain": "king-store",
+      "name": "קינג סטור",
       "status": "success",
-      "availableCityBranches": 19,
+      "availableCityBranches": 2,
       "stores": [
         {
-          "store": "043",
+          "store": "200",
           "subchain": "000",
-          "name": "השישה עשר",
+          "name": "ואדי אלגוז'",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 1650,
+          "published": "2026-12-20T04:08:55+02:00",
+          "items": 3484,
+          "status": "success"
+        },
+        {
+          "store": "3386",
+          "subchain": "000",
+          "name": "וולט ירושלים",
+          "city": "ירושלים",
+          "published": "2026-12-21T02:17:11+02:00",
+          "items": 1876,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 2,
+      "inventoryCount": 48,
+      "inventoryCitiesSample": [
+        "0",
+        "1061",
+        "1139",
+        "1161",
+        "2710",
+        "2730",
+        "3000",
+        "4000",
+        "489",
+        "499",
+        "509",
+        "537"
+      ]
+    },
+    {
+      "chain": "shefa-birkat-hashem",
+      "name": "שפע ברכת השם",
+      "status": "success",
+      "availableCityBranches": 5,
+      "stores": [
+        {
+          "store": "031",
+          "subchain": "000",
+          "name": "בית וגן",
+          "city": "ירושלים",
+          "published": "2026-12-20T06:10:42+02:00",
+          "items": 2895,
           "status": "success"
         },
         {
           "store": "003",
           "subchain": "000",
-          "name": "סנהדריה",
+          "name": "עלי הכהן",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 4361,
-          "status": "success"
-        },
-        {
-          "store": "020",
-          "subchain": "000",
-          "name": "הילל",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2703,
-          "status": "success"
-        },
-        {
-          "store": "021",
-          "subchain": "000",
-          "name": "שמואל הנביא",
-          "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2824,
+          "published": "2026-12-20T06:10:42+02:00",
+          "items": 1575,
           "status": "success"
         }
       ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
+      "selectedBranches": 2,
+      "inventoryCount": 22,
       "inventoryCitiesSample": [
         "0",
+        "1309",
+        "2610",
         "3000",
-        "3616",
+        "31",
+        "3730",
+        "3780",
         "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
+        "6100"
       ]
+    },
+    {
+      "chain": "tiv-taam",
+      "name": "טיב טעם",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "tiv-taam: no Stores file"
     }
   ]
 }
