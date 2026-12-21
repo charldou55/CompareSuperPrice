@@ -1,79 +1,111 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T10:48:09.158761+00:00",
+  "generatedAt": "2026-12-21T17:49:17.743492+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 0,
-  "storesDownloadedThisRun": 0,
-  "productsStored": 39431,
+  "chainsWithSuccessfulDownloads": 2,
+  "storesDownloadedThisRun": 5,
+  "productsStored": 39425,
   "shards": 1058,
-  "barcodeShards": 2664,
+  "barcodeShards": 2663,
   "uniqueStoresCovered": 54,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "fresh-market",
-      "name": "פרש מרקט",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 73,
-      "inventoryCitiesSample": [
-        "1061",
-        "1139",
-        "1345",
-        "182",
-        "2100",
-        "2530",
-        "2620",
-        "2640",
-        "2660",
-        "346",
-        "4000",
-        "5000"
-      ]
-    },
-    {
-      "chain": "meshnat-yosef",
-      "name": "משנת יוסף",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 4,
-      "inventoryCitiesSample": [
-        "0",
-        "2610"
-      ]
-    },
-    {
-      "chain": "super-bareket",
-      "name": "סופר ברקת",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 15,
-      "inventoryCitiesSample": [
-        "0",
-        "2650",
-        "6600",
-        "681",
-        "7200",
-        "8300",
-        "8400",
-        "9400"
-      ]
-    },
-    {
-      "chain": "yellow",
-      "name": "ילו",
+      "chain": "rami-levy",
+      "name": "רמי לוי",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "cerberus: login rejected for user 'Paz_bo'"
+      "error": "rami-levy: no Stores file"
+    },
+    {
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "success",
+      "availableCityBranches": 1,
+      "stores": [
+        {
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-21T00:40:33+02:00",
+          "items": 11721,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 1,
+      "inventoryCount": 52,
+      "inventoryCitiesSample": [
+        "0"
+      ]
+    },
+    {
+      "chain": "osher-ad",
+      "name": "אושר עד",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "osher-ad: no Stores file"
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "011",
+          "subchain": "000",
+          "name": "הר חומה",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 2243,
+          "status": "success"
+        },
+        {
+          "store": "013",
+          "subchain": "000",
+          "name": "מרכז כלל",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 4645,
+          "status": "success"
+        },
+        {
+          "store": "062",
+          "subchain": "000",
+          "name": "נווה יעקב (אביר יעקב)",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 2123,
+          "status": "success"
+        },
+        {
+          "store": "006",
+          "subchain": "000",
+          "name": "ירמיהו אחד",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 2801,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
+      "inventoryCitiesSample": [
+        "0",
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
+      ]
     }
   ]
 }
