@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T07:08:59.793107+00:00",
+  "generatedAt": "2026-12-21T10:48:09.158761+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 4,
+  "chainsWithSuccessfulDownloads": 0,
+  "storesDownloadedThisRun": 0,
   "productsStored": 39431,
   "shards": 1058,
   "barcodeShards": 2664,
@@ -13,85 +13,67 @@
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "rami-levy",
-      "name": "רמי לוי",
-      "status": "failed",
+      "chain": "fresh-market",
+      "name": "פרש מרקט",
+      "status": "no_jerusalem_stores",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 111] Connection refused"
+      "selectedBranches": 0,
+      "inventoryCount": 73,
+      "inventoryCitiesSample": [
+        "1061",
+        "1139",
+        "1345",
+        "182",
+        "2100",
+        "2530",
+        "2620",
+        "2640",
+        "2660",
+        "346",
+        "4000",
+        "5000"
+      ]
     },
     {
-      "chain": "yochananof",
-      "name": "יוחננוף",
-      "status": "failed",
+      "chain": "meshnat-yosef",
+      "name": "משנת יוסף",
+      "status": "no_jerusalem_stores",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 111] Connection refused"
-    },
-    {
-      "chain": "osher-ad",
-      "name": "אושר עד",
-      "status": "failed",
-      "availableCityBranches": 0,
-      "stores": [],
-      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 111] Connection refused"
-    },
-    {
-      "chain": "maayan-2000",
-      "name": "מעיין 2000",
-      "status": "success",
-      "availableCityBranches": 19,
-      "stores": [
-        {
-          "store": "004",
-          "subchain": "000",
-          "name": "פסגת זאב",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 1275,
-          "status": "success"
-        },
-        {
-          "store": "023",
-          "subchain": "000",
-          "name": "קק\"ל",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 1992,
-          "status": "success"
-        },
-        {
-          "store": "044",
-          "subchain": "000",
-          "name": "שמעון חכם",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 1800,
-          "status": "success"
-        },
-        {
-          "store": "002",
-          "subchain": "000",
-          "name": "ים סוף מאה ואחד",
-          "city": "ירושלים",
-          "published": "2026-12-21T03:05:33+02:00",
-          "items": 3373,
-          "status": "success"
-        }
-      ],
-      "selectedBranches": 4,
-      "inventoryCount": 38,
+      "selectedBranches": 0,
+      "inventoryCount": 4,
       "inventoryCitiesSample": [
         "0",
-        "3000",
-        "3616",
-        "3797",
-        "6100",
-        "6700",
-        "874",
-        "9000",
-        "922"
+        "2610"
       ]
+    },
+    {
+      "chain": "super-bareket",
+      "name": "סופר ברקת",
+      "status": "no_jerusalem_stores",
+      "availableCityBranches": 0,
+      "stores": [],
+      "selectedBranches": 0,
+      "inventoryCount": 15,
+      "inventoryCitiesSample": [
+        "0",
+        "2650",
+        "6600",
+        "681",
+        "7200",
+        "8300",
+        "8400",
+        "9400"
+      ]
+    },
+    {
+      "chain": "yellow",
+      "name": "ילו",
+      "status": "failed",
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "cerberus: login rejected for user 'Paz_bo'"
     }
   ]
 }
