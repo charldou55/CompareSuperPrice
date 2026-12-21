@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T01:05:12.519370+00:00",
+  "generatedAt": "2026-12-21T07:08:59.793107+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 3,
-  "productsStored": 39433,
+  "storesDownloadedThisRun": 4,
+  "productsStored": 39431,
   "shards": 1058,
   "barcodeShards": 2664,
   "uniqueStoresCovered": 54,
@@ -18,25 +18,15 @@
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "rami-levy: no Stores file"
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 111] Connection refused"
     },
     {
       "chain": "yochananof",
       "name": "יוחננוף",
       "status": "failed",
-      "availableCityBranches": 1,
-      "stores": [
-        {
-          "store": "020",
-          "status": "failed",
-          "error": "No PriceFull for yochananof/020"
-        }
-      ],
-      "selectedBranches": 1,
-      "inventoryCount": 52,
-      "inventoryCitiesSample": [
-        "0"
-      ]
+      "availableCityBranches": 0,
+      "stores": [],
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 111] Connection refused"
     },
     {
       "chain": "osher-ad",
@@ -44,45 +34,49 @@
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "osher-ad: no Stores file"
+      "error": "GET https://url.publishedprices.co.il/login failed after 3 attempts: [Errno 111] Connection refused"
     },
     {
       "chain": "maayan-2000",
       "name": "מעיין 2000",
-      "status": "partial",
+      "status": "success",
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "022",
+          "store": "004",
           "subchain": "000",
-          "name": "בית ישראל",
+          "name": "פסגת זאב",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2645,
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 1275,
           "status": "success"
         },
         {
-          "store": "007",
+          "store": "023",
           "subchain": "000",
-          "name": "משה דיין",
+          "name": "קק\"ל",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2314,
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 1992,
           "status": "success"
         },
         {
-          "store": "009",
+          "store": "044",
           "subchain": "000",
-          "name": "גבעת מרדכי",
+          "name": "שמעון חכם",
           "city": "ירושלים",
-          "published": "2026-12-20T03:05:34+02:00",
-          "items": 2823,
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 1800,
           "status": "success"
         },
         {
-          "store": "001",
-          "status": "failed",
-          "error": "GET https://maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-001-20261221-030533.GZ -> HTTP 404"
+          "store": "002",
+          "subchain": "000",
+          "name": "ים סוף מאה ואחד",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 3373,
+          "status": "success"
         }
       ],
       "selectedBranches": 4,
