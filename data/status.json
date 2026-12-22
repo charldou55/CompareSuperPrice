@@ -1,50 +1,111 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T21:08:49.526699+00:00",
+  "generatedAt": "2026-12-22T00:22:19.310039+00:00",
   "city": "ירושלים",
-  "adapterCount": 3,
-  "chainsWithSuccessfulDownloads": 0,
-  "storesDownloadedThisRun": 0,
-  "productsStored": 39424,
+  "adapterCount": 4,
+  "chainsWithSuccessfulDownloads": 2,
+  "storesDownloadedThisRun": 5,
+  "productsStored": 39433,
   "shards": 1058,
-  "barcodeShards": 2663,
+  "barcodeShards": 2662,
   "uniqueStoresCovered": 54,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
   "reports": [
     {
-      "chain": "keshet-teamim",
-      "name": "קשת טעמים",
-      "status": "no_jerusalem_stores",
+      "chain": "rami-levy",
+      "name": "רמי לוי",
+      "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 28,
-      "inventoryCitiesSample": [
-        "0",
-        "5000",
-        "7400"
-      ]
+      "error": "rami-levy: no Stores file"
     },
     {
-      "chain": "salach-dabach",
-      "name": "סאלח דבאח",
-      "status": "no_jerusalem_stores",
-      "availableCityBranches": 0,
-      "stores": [],
-      "selectedBranches": 0,
-      "inventoryCount": 12,
+      "chain": "yochananof",
+      "name": "יוחננוף",
+      "status": "success",
+      "availableCityBranches": 1,
+      "stores": [
+        {
+          "store": "020",
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-22T00:41:00+02:00",
+          "items": 11735,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 1,
+      "inventoryCount": 52,
       "inventoryCitiesSample": [
         "0"
       ]
     },
     {
-      "chain": "super-yuda",
-      "name": "סופר יודה",
+      "chain": "osher-ad",
+      "name": "אושר עד",
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "cerberus: login rejected for user 'yuda_ho'"
+      "error": "osher-ad: no Stores file"
+    },
+    {
+      "chain": "maayan-2000",
+      "name": "מעיין 2000",
+      "status": "success",
+      "availableCityBranches": 19,
+      "stores": [
+        {
+          "store": "017",
+          "subchain": "000",
+          "name": "הר חוצבים",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 2000,
+          "status": "success"
+        },
+        {
+          "store": "018",
+          "subchain": "000",
+          "name": "גילה",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 1902,
+          "status": "success"
+        },
+        {
+          "store": "063",
+          "subchain": "000",
+          "name": "מורדות גילה",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 1294,
+          "status": "success"
+        },
+        {
+          "store": "003",
+          "subchain": "000",
+          "name": "סנהדריה",
+          "city": "ירושלים",
+          "published": "2026-12-21T03:05:33+02:00",
+          "items": 4386,
+          "status": "success"
+        }
+      ],
+      "selectedBranches": 4,
+      "inventoryCount": 38,
+      "inventoryCitiesSample": [
+        "0",
+        "3000",
+        "3616",
+        "3797",
+        "6100",
+        "6700",
+        "874",
+        "9000",
+        "922"
+      ]
     }
   ]
 }
