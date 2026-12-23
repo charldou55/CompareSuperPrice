@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T08:42:05.298187+00:00",
+  "generatedAt": "2026-12-23T16:28:15.401945+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 39400,
+  "productsStored": 39388,
   "shards": 1057,
   "barcodeShards": 2662,
   "uniqueStoresCovered": 54,
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "017",
+          "store": "020",
           "subchain": "000",
-          "name": "הר חוצבים",
+          "name": "הילל",
           "city": "ירושלים",
           "published": "2026-12-23T03:05:32+02:00",
-          "items": 1951,
+          "items": 2665,
           "status": "success"
         },
         {
-          "store": "018",
+          "store": "021",
           "subchain": "000",
-          "name": "גילה",
+          "name": "שמואל הנביא",
           "city": "ירושלים",
           "published": "2026-12-23T03:05:32+02:00",
-          "items": 1866,
+          "items": 2768,
           "status": "success"
         },
         {
-          "store": "063",
+          "store": "043",
           "subchain": "000",
-          "name": "מורדות גילה",
+          "name": "השישה עשר",
           "city": "ירושלים",
           "published": "2026-12-23T03:05:32+02:00",
-          "items": 1246,
+          "items": 1756,
           "status": "success"
         },
         {
-          "store": "001",
+          "store": "002",
           "subchain": "000",
-          "name": "רכס",
+          "name": "ים סוף מאה ואחד",
           "city": "ירושלים",
           "published": "2026-12-23T03:05:32+02:00",
-          "items": 1495,
+          "items": 3334,
           "status": "success"
         }
       ],
