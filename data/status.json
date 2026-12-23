@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T21:23:20.784318+00:00",
+  "generatedAt": "2026-12-23T02:05:42.719381+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 39391,
-  "shards": 1058,
-  "barcodeShards": 2658,
+  "productsStored": 39409,
+  "shards": 1057,
+  "barcodeShards": 2663,
   "uniqueStoresCovered": 54,
   "uniqueChainsCovered": 11,
   "completeNationwide": false,
@@ -31,7 +31,7 @@
           "subchain": "001",
           "name": "ירושלים תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-22T00:41:00+02:00",
+          "published": "2026-12-23T00:40:32+02:00",
           "items": 11735,
           "status": "success"
         }
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "004",
+          "store": "011",
           "subchain": "000",
-          "name": "פסגת זאב",
+          "name": "הר חומה",
           "city": "ירושלים",
-          "published": "2026-12-22T03:05:38+02:00",
-          "items": 1267,
+          "published": "2026-12-23T03:05:32+02:00",
+          "items": 2260,
           "status": "success"
         },
         {
-          "store": "023",
+          "store": "013",
           "subchain": "000",
-          "name": "קק\"ל",
+          "name": "מרכז כלל",
           "city": "ירושלים",
-          "published": "2026-12-22T03:05:38+02:00",
-          "items": 2016,
+          "published": "2026-12-23T03:05:32+02:00",
+          "items": 4665,
           "status": "success"
         },
         {
-          "store": "044",
+          "store": "062",
           "subchain": "000",
-          "name": "שמעון חכם",
+          "name": "נווה יעקב (אביר יעקב)",
           "city": "ירושלים",
-          "published": "2026-12-22T03:05:38+02:00",
-          "items": 1787,
+          "published": "2026-12-23T03:05:32+02:00",
+          "items": 2074,
           "status": "success"
         },
         {
-          "store": "006",
+          "store": "003",
           "subchain": "000",
-          "name": "ירמיהו אחד",
+          "name": "סנהדריה",
           "city": "ירושלים",
-          "published": "2026-12-22T03:05:38+02:00",
-          "items": 2753,
+          "published": "2026-12-23T03:05:32+02:00",
+          "items": 4265,
           "status": "success"
         }
       ],
