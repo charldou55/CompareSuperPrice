@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T10:04:51.008376+00:00",
+  "generatedAt": "2026-12-24T17:11:21.029670+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 36443,
+  "productsStored": 36440,
   "shards": 1004,
-  "barcodeShards": 2210,
+  "barcodeShards": 2212,
   "uniqueStoresCovered": 49,
   "uniqueChainsCovered": 9,
   "completeNationwide": false,
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "011",
+          "store": "017",
           "subchain": "000",
-          "name": "הר חומה",
+          "name": "הר חוצבים",
           "city": "ירושלים",
           "published": "2026-12-24T03:05:35+02:00",
-          "items": 2181,
+          "items": 1934,
           "status": "success"
         },
         {
-          "store": "013",
+          "store": "018",
           "subchain": "000",
-          "name": "מרכז כלל",
+          "name": "גילה",
           "city": "ירושלים",
           "published": "2026-12-24T03:05:35+02:00",
-          "items": 4696,
+          "items": 1836,
           "status": "success"
         },
         {
-          "store": "062",
+          "store": "063",
           "subchain": "000",
-          "name": "נווה יעקב",
+          "name": "מורדות גילה",
           "city": "ירושלים",
           "published": "2026-12-24T03:05:35+02:00",
-          "items": 1969,
+          "items": 1267,
           "status": "success"
         },
         {
-          "store": "001",
+          "store": "002",
           "subchain": "000",
-          "name": "רכס",
+          "name": "ים סוף מאה ואחד",
           "city": "ירושלים",
           "published": "2026-12-24T03:05:35+02:00",
-          "items": 1461,
+          "items": 3336,
           "status": "success"
         }
       ],
