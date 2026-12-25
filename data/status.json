@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T02:58:16.634675+00:00",
+  "generatedAt": "2026-12-25T10:11:52.488082+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 35936,
-  "shards": 995,
-  "barcodeShards": 2187,
-  "uniqueStoresCovered": 47,
-  "uniqueChainsCovered": 9,
+  "productsStored": 35311,
+  "shards": 977,
+  "barcodeShards": 2121,
+  "uniqueStoresCovered": 45,
+  "uniqueChainsCovered": 8,
   "completeNationwide": false,
   "reports": [
     {
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "007",
+          "store": "006",
           "subchain": "000",
-          "name": "משה דיין",
+          "name": "ירמיהו אחד",
           "city": "ירושלים",
           "published": "2026-12-25T03:05:34+02:00",
-          "items": 2119,
+          "items": 2822,
           "status": "success"
         },
         {
-          "store": "009",
+          "store": "023",
           "subchain": "000",
-          "name": "גבעת מרדכי",
+          "name": "קק\"ל",
           "city": "ירושלים",
           "published": "2026-12-25T03:05:34+02:00",
-          "items": 2728,
+          "items": 2013,
           "status": "success"
         },
         {
-          "store": "022",
+          "store": "044",
           "subchain": "000",
-          "name": "בית ישראל",
+          "name": "שמעון חכם",
           "city": "ירושלים",
           "published": "2026-12-25T03:05:34+02:00",
-          "items": 2558,
+          "items": 1808,
           "status": "success"
         },
         {
-          "store": "003",
+          "store": "001",
           "subchain": "000",
-          "name": "סנהדריה",
+          "name": "רכס",
           "city": "ירושלים",
           "published": "2026-12-25T03:05:34+02:00",
-          "items": 4401,
+          "items": 1404,
           "status": "success"
         }
       ],
