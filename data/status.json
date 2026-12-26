@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T09:42:00.182098+00:00",
+  "generatedAt": "2026-12-26T16:13:24.859109+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 33500,
+  "productsStored": 33528,
   "shards": 947,
-  "barcodeShards": 2021,
+  "barcodeShards": 2026,
   "uniqueStoresCovered": 39,
   "uniqueChainsCovered": 7,
   "completeNationwide": false,
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "007",
+          "store": "006",
           "subchain": "000",
-          "name": "משה דיין",
+          "name": "ירמיהו אחד",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2272,
+          "items": 3033,
           "status": "success"
         },
         {
-          "store": "009",
+          "store": "023",
           "subchain": "000",
-          "name": "גבעת מרדכי",
+          "name": "קק\"ל",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2966,
+          "items": 2241,
           "status": "success"
         },
         {
-          "store": "022",
+          "store": "044",
           "subchain": "000",
-          "name": "בית ישראל",
+          "name": "שמעון חכם",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2703,
+          "items": 1966,
           "status": "success"
         },
         {
-          "store": "001",
+          "store": "002",
           "subchain": "000",
-          "name": "רכס",
+          "name": "ים סוף מאה ואחד",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 1583,
+          "items": 3635,
           "status": "success"
         }
       ],
