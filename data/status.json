@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T02:52:41.911610+00:00",
+  "generatedAt": "2026-12-26T09:42:00.182098+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 33762,
-  "shards": 949,
-  "barcodeShards": 2038,
-  "uniqueStoresCovered": 40,
+  "productsStored": 33500,
+  "shards": 947,
+  "barcodeShards": 2021,
+  "uniqueStoresCovered": 39,
   "uniqueChainsCovered": 7,
   "completeNationwide": false,
   "reports": [
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "020",
+          "store": "007",
           "subchain": "000",
-          "name": "הילל",
+          "name": "משה דיין",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2853,
+          "items": 2272,
           "status": "success"
         },
         {
-          "store": "021",
+          "store": "009",
           "subchain": "000",
-          "name": "שמואל הנביא",
+          "name": "גבעת מרדכי",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2950,
+          "items": 2966,
           "status": "success"
         },
         {
-          "store": "043",
+          "store": "022",
           "subchain": "000",
-          "name": "השישה עשר",
+          "name": "בית ישראל",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 1865,
+          "items": 2703,
           "status": "success"
         },
         {
-          "store": "003",
+          "store": "001",
           "subchain": "000",
-          "name": "סנהדריה",
+          "name": "רכס",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 4546,
+          "items": 1583,
           "status": "success"
         }
       ],
