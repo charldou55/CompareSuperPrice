@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T22:43:30.852113+00:00",
+  "generatedAt": "2026-12-26T02:52:41.911610+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
-  "chainsWithSuccessfulDownloads": 1,
-  "storesDownloadedThisRun": 4,
-  "productsStored": 33776,
+  "chainsWithSuccessfulDownloads": 2,
+  "storesDownloadedThisRun": 5,
+  "productsStored": 33762,
   "shards": 949,
-  "barcodeShards": 2037,
-  "uniqueStoresCovered": 41,
+  "barcodeShards": 2038,
+  "uniqueStoresCovered": 40,
   "uniqueChainsCovered": 7,
   "completeNationwide": false,
   "reports": [
@@ -23,13 +23,17 @@
     {
       "chain": "yochananof",
       "name": "יוחננוף",
-      "status": "failed",
+      "status": "success",
       "availableCityBranches": 1,
       "stores": [
         {
           "store": "020",
-          "status": "failed",
-          "error": "No PriceFull for yochananof/020"
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
+          "city": "ירושלים",
+          "published": "2026-12-26T00:40:32+02:00",
+          "items": 11667,
+          "status": "success"
         }
       ],
       "selectedBranches": 1,
@@ -53,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "017",
+          "store": "020",
           "subchain": "000",
-          "name": "הר חוצבים",
+          "name": "הילל",
           "city": "ירושלים",
-          "published": "2026-12-25T03:05:34+02:00",
-          "items": 2062,
+          "published": "2026-12-26T03:05:49+02:00",
+          "items": 2853,
           "status": "success"
         },
         {
-          "store": "018",
+          "store": "021",
           "subchain": "000",
-          "name": "גילה",
+          "name": "שמואל הנביא",
           "city": "ירושלים",
-          "published": "2026-12-25T03:05:34+02:00",
-          "items": 1805,
+          "published": "2026-12-26T03:05:49+02:00",
+          "items": 2950,
           "status": "success"
         },
         {
-          "store": "063",
+          "store": "043",
           "subchain": "000",
-          "name": "מורדות גילה",
+          "name": "השישה עשר",
           "city": "ירושלים",
-          "published": "2026-12-25T03:05:34+02:00",
-          "items": 1322,
+          "published": "2026-12-26T03:05:49+02:00",
+          "items": 1865,
           "status": "success"
         },
         {
-          "store": "004",
+          "store": "003",
           "subchain": "000",
-          "name": "פסגת זאב",
+          "name": "סנהדריה",
           "city": "ירושלים",
-          "published": "2026-12-25T03:05:34+02:00",
-          "items": 1234,
+          "published": "2026-12-26T03:05:49+02:00",
+          "items": 4546,
           "status": "success"
         }
       ],
