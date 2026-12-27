@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T00:32:39.450216+00:00",
+  "generatedAt": "2026-12-27T06:59:51.309156+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 28723,
-  "shards": 922,
-  "barcodeShards": 1808,
-  "uniqueStoresCovered": 30,
-  "uniqueChainsCovered": 6,
+  "productsStored": 20947,
+  "shards": 886,
+  "barcodeShards": 1524,
+  "uniqueStoresCovered": 28,
+  "uniqueChainsCovered": 5,
   "completeNationwide": false,
   "reports": [
     {
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "017",
+          "store": "020",
           "subchain": "000",
-          "name": "הר חוצבים",
+          "name": "הילל",
           "city": "ירושלים",
-          "published": "2026-12-26T03:05:49+02:00",
-          "items": 2108,
+          "published": "2026-12-27T03:05:37+02:00",
+          "items": 2676,
           "status": "success"
         },
         {
-          "store": "018",
+          "store": "021",
           "subchain": "000",
-          "name": "גילה",
+          "name": "שמואל הנביא",
           "city": "ירושלים",
-          "published": "2026-12-26T03:05:49+02:00",
-          "items": 1974,
+          "published": "2026-12-27T03:05:37+02:00",
+          "items": 2843,
           "status": "success"
         },
         {
-          "store": "063",
+          "store": "043",
           "subchain": "000",
-          "name": "מורדות גילה",
+          "name": "השישה עשר",
           "city": "ירושלים",
-          "published": "2026-12-26T03:05:49+02:00",
-          "items": 1521,
+          "published": "2026-12-27T03:05:37+02:00",
+          "items": 1702,
           "status": "success"
         },
         {
-          "store": "003",
+          "store": "001",
           "subchain": "000",
-          "name": "סנהדריה",
+          "name": "רכס",
           "city": "ירושלים",
-          "published": "2026-12-26T03:05:49+02:00",
-          "items": 4546,
+          "published": "2026-12-27T03:05:37+02:00",
+          "items": 1500,
           "status": "success"
         }
       ],
