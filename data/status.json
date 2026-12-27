@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T20:45:03.610822+00:00",
+  "generatedAt": "2026-12-27T00:32:39.450216+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 32375,
-  "shards": 940,
-  "barcodeShards": 1980,
-  "uniqueStoresCovered": 35,
-  "uniqueChainsCovered": 7,
+  "productsStored": 28723,
+  "shards": 922,
+  "barcodeShards": 1808,
+  "uniqueStoresCovered": 30,
+  "uniqueChainsCovered": 6,
   "completeNationwide": false,
   "reports": [
     {
@@ -31,7 +31,7 @@
           "subchain": "001",
           "name": "ירושלים תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-26T00:40:32+02:00",
+          "published": "2026-12-27T00:40:32+02:00",
           "items": 11667,
           "status": "success"
         }
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "011",
+          "store": "017",
           "subchain": "000",
-          "name": "הר חומה",
+          "name": "הר חוצבים",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2383,
+          "items": 2108,
           "status": "success"
         },
         {
-          "store": "013",
+          "store": "018",
           "subchain": "000",
-          "name": "מרכז כלל",
+          "name": "גילה",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 5044,
+          "items": 1974,
           "status": "success"
         },
         {
-          "store": "062",
+          "store": "063",
           "subchain": "000",
-          "name": "נווה יעקב",
+          "name": "מורדות גילה",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 2145,
+          "items": 1521,
           "status": "success"
         },
         {
-          "store": "004",
+          "store": "003",
           "subchain": "000",
-          "name": "פסגת זאב",
+          "name": "סנהדריה",
           "city": "ירושלים",
           "published": "2026-12-26T03:05:49+02:00",
-          "items": 1411,
+          "items": 4546,
           "status": "success"
         }
       ],
