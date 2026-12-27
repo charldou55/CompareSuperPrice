@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T06:59:51.309156+00:00",
+  "generatedAt": "2026-12-27T14:23:31.026343+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 20947,
+  "productsStored": 20937,
   "shards": 886,
-  "barcodeShards": 1524,
+  "barcodeShards": 1525,
   "uniqueStoresCovered": 28,
   "uniqueChainsCovered": 5,
   "completeNationwide": false,
@@ -48,7 +48,7 @@
       "status": "failed",
       "availableCityBranches": 0,
       "stores": [],
-      "error": "osher-ad: no Stores file"
+      "error": "not valid XML: no element found: line 1, column 0"
     },
     {
       "chain": "maayan-2000",
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "020",
+          "store": "007",
           "subchain": "000",
-          "name": "הילל",
+          "name": "משה דיין",
           "city": "ירושלים",
           "published": "2026-12-27T03:05:37+02:00",
-          "items": 2676,
+          "items": 2237,
           "status": "success"
         },
         {
-          "store": "021",
+          "store": "009",
           "subchain": "000",
-          "name": "שמואל הנביא",
+          "name": "גבעת מרדכי",
           "city": "ירושלים",
           "published": "2026-12-27T03:05:37+02:00",
-          "items": 2843,
+          "items": 2791,
           "status": "success"
         },
         {
-          "store": "043",
+          "store": "022",
           "subchain": "000",
-          "name": "השישה עשר",
+          "name": "בית ישראל",
           "city": "ירושלים",
           "published": "2026-12-27T03:05:37+02:00",
-          "items": 1702,
+          "items": 2561,
           "status": "success"
         },
         {
-          "store": "001",
+          "store": "002",
           "subchain": "000",
-          "name": "רכס",
+          "name": "ים סוף מאה ואחד",
           "city": "ירושלים",
           "published": "2026-12-27T03:05:37+02:00",
-          "items": 1500,
+          "items": 3482,
           "status": "success"
         }
       ],
