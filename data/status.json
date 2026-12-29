@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T16:15:25.833812+00:00",
+  "generatedAt": "2026-12-29T00:56:58.921130+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 2,
   "storesDownloadedThisRun": 5,
-  "productsStored": 18930,
-  "shards": 849,
-  "barcodeShards": 1416,
+  "productsStored": 18927,
+  "shards": 847,
+  "barcodeShards": 1418,
   "uniqueStoresCovered": 24,
   "uniqueChainsCovered": 4,
   "completeNationwide": false,
@@ -31,8 +31,8 @@
           "subchain": "001",
           "name": "ירושלים תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-28T00:40:38+02:00",
-          "items": 11660,
+          "published": "2026-12-29T00:40:32+02:00",
+          "items": 11654,
           "status": "success"
         }
       ],
@@ -57,39 +57,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "020",
+          "store": "007",
           "subchain": "000",
-          "name": "הילל",
+          "name": "משה דיין",
           "city": "ירושלים",
           "published": "2026-12-28T03:54:37+02:00",
-          "items": 2699,
+          "items": 2241,
           "status": "success"
         },
         {
-          "store": "021",
+          "store": "009",
           "subchain": "000",
-          "name": "שמואל הנביא",
+          "name": "גבעת מרדכי",
           "city": "ירושלים",
           "published": "2026-12-28T03:54:37+02:00",
-          "items": 2831,
+          "items": 2781,
           "status": "success"
         },
         {
-          "store": "043",
+          "store": "022",
           "subchain": "000",
-          "name": "השישה עשר",
+          "name": "בית ישראל",
           "city": "ירושלים",
           "published": "2026-12-28T03:54:37+02:00",
-          "items": 1695,
+          "items": 2559,
           "status": "success"
         },
         {
-          "store": "002",
+          "store": "004",
           "subchain": "000",
-          "name": "ים סוף מאה ואחד",
+          "name": "פסגת זאב",
           "city": "ירושלים",
           "published": "2026-12-28T03:54:37+02:00",
-          "items": 3464,
+          "items": 1333,
           "status": "success"
         }
       ],
