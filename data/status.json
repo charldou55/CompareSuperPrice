@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T11:44:27.614220+00:00",
+  "generatedAt": "2026-12-30T19:23:22.288234+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 4,
   "storesDownloadedThisRun": 12,
-  "productsStored": 30510,
-  "shards": 899,
-  "barcodeShards": 1791,
+  "productsStored": 30517,
+  "shards": 898,
+  "barcodeShards": 1795,
   "uniqueStoresCovered": 34,
   "uniqueChainsCovered": 4,
   "completeNationwide": false,
@@ -19,39 +19,39 @@
       "availableCityBranches": 11,
       "stores": [
         {
-          "store": "048",
+          "store": "003",
           "subchain": "001",
-          "name": "עטרות",
+          "name": "רמות",
           "city": "ירושלים",
-          "published": "2026-12-30T12:00:12+02:00",
-          "items": 14152,
+          "published": "2026-12-30T18:00:06+02:00",
+          "items": 7585,
           "status": "success"
         },
         {
-          "store": "700",
+          "store": "005",
           "subchain": "001",
-          "name": "בית הפירות פסגת זאב",
+          "name": "רב מכר",
+          "city": "ירושלים",
+          "published": "2026-12-30T12:00:20+02:00",
+          "items": 14582,
+          "status": "success"
+        },
+        {
+          "store": "705",
+          "subchain": "001",
+          "name": "בית הפירות קריית יוב",
           "city": "ירושלים",
           "published": "2026-12-30T12:00:07+02:00",
-          "items": 4372,
+          "items": 5167,
           "status": "success"
         },
         {
-          "store": "703",
+          "store": "002",
           "subchain": "001",
-          "name": "בית הפירות פת",
-          "city": "ירושלים",
-          "published": "2026-12-30T12:00:17+02:00",
-          "items": 5194,
-          "status": "success"
-        },
-        {
-          "store": "001",
-          "subchain": "001",
-          "name": "תלפיות",
+          "name": "בזק מחסני מזון",
           "city": "ירושלים",
           "published": "2026-12-30T12:15:00+02:00",
-          "items": 12810,
+          "items": 11372,
           "status": "success"
         }
       ],
@@ -105,8 +105,8 @@
           "subchain": "001",
           "name": "גבעת שאול",
           "city": "ירושלים",
-          "published": "2026-12-30T11:05:02+02:00",
-          "items": 6363,
+          "published": "2026-12-30T14:05:01+02:00",
+          "items": 6366,
           "status": "success"
         },
         {
@@ -114,8 +114,8 @@
           "subchain": "001",
           "name": "תלפיות",
           "city": "ירושלים",
-          "published": "2026-12-30T11:05:02+02:00",
-          "items": 6360,
+          "published": "2026-12-30T14:05:02+02:00",
+          "items": 6363,
           "status": "success"
         },
         {
@@ -123,8 +123,8 @@
           "subchain": "001",
           "name": "שמגר",
           "city": "ירושלים",
-          "published": "2026-12-30T11:05:01+02:00",
-          "items": 5889,
+          "published": "2026-12-30T14:05:01+02:00",
+          "items": 5896,
           "status": "success"
         }
       ],
@@ -152,39 +152,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "007",
+          "store": "006",
           "subchain": "000",
-          "name": "משה דיין",
+          "name": "ירמיהו אחד",
           "city": "ירושלים",
           "published": "2026-12-30T03:54:35+02:00",
-          "items": 2136,
+          "items": 2807,
           "status": "success"
         },
         {
-          "store": "009",
+          "store": "023",
           "subchain": "000",
-          "name": "גבעת מרדכי",
+          "name": "קק\"ל",
           "city": "ירושלים",
           "published": "2026-12-30T03:54:35+02:00",
-          "items": 2725,
+          "items": 2118,
           "status": "success"
         },
         {
-          "store": "022",
+          "store": "044",
           "subchain": "000",
-          "name": "בית ישראל",
+          "name": "שמעון חכם",
           "city": "ירושלים",
           "published": "2026-12-30T03:54:35+02:00",
-          "items": 2492,
+          "items": 1876,
           "status": "success"
         },
         {
-          "store": "003",
+          "store": "001",
           "subchain": "000",
-          "name": "סנהדריה",
+          "name": "רכס",
           "city": "ירושלים",
           "published": "2026-12-30T03:54:35+02:00",
-          "items": 4306,
+          "items": 1442,
           "status": "success"
         }
       ],
