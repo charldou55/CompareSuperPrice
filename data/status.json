@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T22:36:07.706682+00:00",
+  "generatedAt": "2027-01-01T03:42:30.478898+00:00",
   "city": "ירושלים",
   "adapterCount": 4,
   "chainsWithSuccessfulDownloads": 3,
   "storesDownloadedThisRun": 9,
-  "productsStored": 30424,
-  "shards": 898,
-  "barcodeShards": 1790,
+  "productsStored": 30404,
+  "shards": 897,
+  "barcodeShards": 1793,
   "uniqueStoresCovered": 34,
   "uniqueChainsCovered": 4,
   "completeNationwide": false,
@@ -19,39 +19,39 @@
       "availableCityBranches": 11,
       "stores": [
         {
-          "store": "013",
+          "store": "048",
           "subchain": "001",
-          "name": "גבעת שאול",
+          "name": "עטרות",
           "city": "ירושלים",
-          "published": "2027-01-01T00:10:12+02:00",
-          "items": 12122,
+          "published": "2027-01-01T00:10:05+02:00",
+          "items": 14178,
           "status": "success"
         },
         {
-          "store": "022",
+          "store": "700",
           "subchain": "001",
-          "name": "כנפי נשרים",
+          "name": "בית הפירות פסגת זאב",
           "city": "ירושלים",
-          "published": "2027-01-01T00:10:16+02:00",
-          "items": 13314,
+          "published": "2027-01-01T00:10:06+02:00",
+          "items": 4370,
           "status": "success"
         },
         {
-          "store": "706",
+          "store": "703",
           "subchain": "001",
-          "name": "ב.הפירות ארמון הנציב",
+          "name": "בית הפירות פת",
           "city": "ירושלים",
-          "published": "2027-01-01T00:10:18+02:00",
-          "items": 5390,
+          "published": "2027-01-01T00:10:05+02:00",
+          "items": 5187,
           "status": "success"
         },
         {
-          "store": "002",
+          "store": "001",
           "subchain": "001",
-          "name": "בזק מחסני מזון",
+          "name": "תלפיות",
           "city": "ירושלים",
-          "published": "2027-01-01T00:10:16+02:00",
-          "items": 11370,
+          "published": "2027-01-01T00:10:19+02:00",
+          "items": 12791,
           "status": "success"
         }
       ],
@@ -75,13 +75,17 @@
     {
       "chain": "yochananof",
       "name": "יוחננוף",
-      "status": "failed",
+      "status": "success",
       "availableCityBranches": 1,
       "stores": [
         {
           "store": "020",
-          "status": "failed",
-          "error": "No PriceFull for yochananof/020"
+          "subchain": "001",
+          "name": "ירושלים תלפיות",
+          "city": "ירושלים",
+          "published": "2027-01-01T00:40:31+02:00",
+          "items": 11666,
+          "status": "success"
         }
       ],
       "selectedBranches": 1,
@@ -93,7 +97,7 @@
     {
       "chain": "osher-ad",
       "name": "אושר עד",
-      "status": "partial",
+      "status": "failed",
       "availableCityBranches": 3,
       "stores": [
         {
@@ -103,12 +107,8 @@
         },
         {
           "store": "026",
-          "subchain": "001",
-          "name": "תלפיות",
-          "city": "ירושלים",
-          "published": "2026-12-31T14:05:02+02:00",
-          "items": 6357,
-          "status": "success"
+          "status": "failed",
+          "error": "No PriceFull for osher-ad/026"
         },
         {
           "store": "028",
@@ -140,39 +140,39 @@
       "availableCityBranches": 19,
       "stores": [
         {
-          "store": "007",
+          "store": "006",
           "subchain": "000",
-          "name": "משה דיין",
+          "name": "ירמיהו אחד",
           "city": "ירושלים",
-          "published": "2026-12-31T03:54:27+02:00",
-          "items": 2122,
+          "published": "2027-01-01T03:54:28+02:00",
+          "items": 2816,
           "status": "success"
         },
         {
-          "store": "009",
+          "store": "023",
           "subchain": "000",
-          "name": "גבעת מרדכי",
+          "name": "קק\"ל",
           "city": "ירושלים",
-          "published": "2026-12-31T03:54:27+02:00",
-          "items": 2679,
+          "published": "2027-01-01T03:54:28+02:00",
+          "items": 2023,
           "status": "success"
         },
         {
-          "store": "022",
+          "store": "044",
           "subchain": "000",
-          "name": "בית ישראל",
+          "name": "שמעון חכם",
           "city": "ירושלים",
-          "published": "2026-12-31T03:54:27+02:00",
-          "items": 2433,
+          "published": "2027-01-01T03:54:28+02:00",
+          "items": 1848,
           "status": "success"
         },
         {
-          "store": "001",
+          "store": "002",
           "subchain": "000",
-          "name": "רכס",
+          "name": "ים סוף מאה ואחד",
           "city": "ירושלים",
-          "published": "2026-12-31T03:54:27+02:00",
-          "items": 1417,
+          "published": "2027-01-01T03:54:28+02:00",
+          "items": 3427,
           "status": "success"
         }
       ],
